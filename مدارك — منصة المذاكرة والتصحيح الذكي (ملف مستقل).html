@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<!-- saved from url=(0100)https://ais-dev-yd7g47dzrm2gbmostyrpyb-711964075543.europe-west3.run.app/madarek-study-platform.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدارك — منصة المذاكرة والتصحيح الذكي (ملف مستقل)</title>
+  <meta name="description" content="منصة مذاكرة شاملة تضم مقررات الاقتصاد والتسويق واللوجستيات مع تصحيح ذكي فوري، بنك أخطاء، امتحانات موقتة، وحفظ محلي دون الحاجة لإنترنت.">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./مدارك — منصة المذاكرة والتصحيح الذكي (ملف مستقل)_files/css2" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-2: #475569;
+      --text-3: #64748b;
+      --teal: #0f766e;
+      --teal-hover: #0d9488;
+      --teal-soft: #f0fdfa;
+      --teal-border: #99f6e4;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --sky: #0369a1;
+      --sky-soft: #f0f9ff;
+      --sky-border: #bae6fd;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --green-border: #86efac;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --red-border: #fca5a5;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --radius: 16px;
+    }
+    html.dark {
+      --bg: #020617;
+      --surface: #0f172a;
+      --surface-2: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --text: #f1f5f9;
+      --text-2: #cbd5e1;
+      --text-3: #94a3b8;
+      --teal: #2dd4bf;
+      --teal-hover: #5eead4;
+      --teal-soft: rgba(13, 148, 136, 0.14);
+      --teal-border: rgba(45, 212, 191, 0.35);
+      --amber: #fbbf24;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --amber-border: rgba(251, 191, 36, 0.35);
+      --sky: #38bdf8;
+      --sky-soft: rgba(14, 165, 233, 0.14);
+      --sky-border: rgba(56, 189, 248, 0.35);
+      --green: #4ade80;
+      --green-soft: rgba(22, 163, 74, 0.16);
+      --green-border: rgba(74, 222, 128, 0.35);
+      --red: #f87171;
+      --red-soft: rgba(220, 38, 38, 0.16);
+      --red-border: rgba(248, 113, 113, 0.35);
+      --shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    h1, h2, h3, .font-display {
+      font-family: "Alexandria", "IBM Plex Sans Arabic", system-ui, sans-serif;
+      margin: 0;
+      line-height: 1.35;
+    }
+    button, input, select, textarea { font-family: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: none;
+      border: 0;
+      color: var(--text);
+      padding: 0;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: #0f766e;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-2);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-btn:hover { background: var(--surface-2); color: var(--text); }
+    .nav-btn.active { background: var(--teal-soft); color: var(--teal); }
+    .count-badge {
+      background: var(--red-soft);
+      color: var(--red);
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      padding: 6px 11px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .icon-btn:hover { background: var(--surface-2); color: var(--text); }
+
+    /* Container */
+    .main {
+      width: 100%;
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 28px 16px 56px;
+      flex: 1;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      text-align: center;
+      max-width: 680px;
+      margin: 8px auto 32px;
+    }
+    .hero h1 { font-size: clamp(26px, 4.5vw, 38px); font-weight: 800; margin-bottom: 12px; }
+    .hero p { font-size: 16px; color: var(--text-2); margin: 0; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 820px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    .course-card {
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s, border-color 0.16s;
+      color: var(--text);
+    }
+    .course-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+    .course-card.teal { border-top: 4px solid #0f766e; }
+    .course-card.amber { border-top: 4px solid #d97706; }
+    .course-card.sky { border-top: 4px solid #0284c7; }
+    .course-meta {
+      font-size: 13px;
+      color: var(--text-3);
+      margin-top: 12px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .progress-bar {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill { height: 100%; border-radius: 999px; transition: width 0.25s; }
+    .progress-fill.teal { background: #0f766e; }
+    .progress-fill.amber { background: #d97706; }
+    .progress-fill.sky { background: #0284c7; }
+    .backup-bar {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-2);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      padding: 9px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+    .btn-primary { background: #0f766e; color: #fff; }
+    .btn-primary:hover { background: #0d9488; }
+    .btn-secondary { background: var(--surface); border-color: var(--border-strong); color: var(--text); }
+    .btn-secondary:hover { background: var(--surface-2); }
+    .btn-soft { background: var(--teal-soft); border-color: var(--teal-border); color: var(--teal); }
+    .btn-danger { background: var(--red-soft); border-color: var(--red-border); color: var(--red); }
+    .btn-sm { padding: 6px 12px; font-size: 13px; border-radius: 9px; }
+
+    /* Course tabs */
+    .course-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-2);
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { background: var(--surface-2); color: var(--text); }
+    .tab-btn.active { background: #0f766e; color: #fff; }
+
+    /* Filter bar */
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .select, .input, .textarea {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      border-radius: 11px;
+      padding: 9px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+    .select:focus, .input:focus, .textarea:focus { border-color: #0f766e; }
+    .textarea { width: 100%; min-height: 105px; resize: vertical; line-height: 1.7; }
+
+    /* Tags */
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      color: var(--text-2);
+    }
+    .tag.ok { background: var(--green-soft); color: var(--green); }
+    .tag.bad { background: var(--red-soft); color: var(--red); }
+    .tag.warn { background: var(--amber-soft); color: var(--amber); }
+    .tag.teal { background: var(--teal-soft); color: var(--teal); }
+
+    /* Stack */
+    .stack { display: flex; flex-direction: column; gap: 14px; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .row-start { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* Topic card */
+    .rule-box {
+      margin-top: 10px;
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      border-radius: 11px;
+      padding: 10px 14px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .flashcard {
+      margin-top: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .note-item {
+      margin-top: 8px;
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    /* MCQ */
+    .choices { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+    .choice {
+      width: 100%;
+      text-align: right;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      transition: border-color 0.14s, background 0.14s;
+    }
+    .choice:hover:not(:disabled) { border-color: #0f766e; background: var(--teal-soft); }
+    .choice.selected { border-color: #0f766e; background: var(--teal-soft); }
+    .choice.correct { border-color: #16a34a; background: var(--green-soft); }
+    .choice.wrong { border-color: #dc2626; background: var(--red-soft); }
+    .choice-letter {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      color: var(--text-2);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .choice.correct .choice-letter { background: #16a34a; color: #fff; }
+    .choice.wrong .choice-letter { background: #dc2626; color: #fff; }
+    .explain-box {
+      margin-top: 14px;
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 14px;
+      border: 1px solid var(--border);
+    }
+    .explain-box.ok { background: var(--green-soft); border-color: var(--green-border); }
+    .explain-box.bad { background: var(--red-soft); border-color: var(--red-border); }
+    .hint-line {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-strong);
+      color: var(--text-2);
+      font-size: 13.5px;
+    }
+
+    /* Essay rubric */
+    .rubric-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      font-size: 14px;
+      margin-top: 7px;
+      cursor: pointer;
+    }
+    .rubric-item.matched { background: var(--green-soft); }
+    .rubric-item input { margin-top: 4px; width: 16px; height: 16px; accent-color: #0f766e; }
+
+    /* Sticky exam bar */
+    .exam-bar {
+      position: sticky;
+      top: 62px;
+      z-index: 30;
+      background: var(--surface);
+      border: 1px solid var(--teal-border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+    .timer {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+    .timer.low { color: var(--red); }
+
+    /* Score summary */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    @media (max-width: 600px) { .stat-grid { grid-template-columns: 1fr; } }
+    .stat-box {
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stat-val { font-size: 24px; font-weight: 800; }
+    .stat-lbl { font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+
+    .empty {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-3);
+      font-size: 15px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    html.dark .toast { background: #f1f5f9; color: #0f172a; }
+    .toast.show { opacity: 1; }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 18px 16px;
+      font-size: 12.5px;
+      color: var(--text-3);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+<script src="./مدارك — منصة المذاكرة والتصحيح الذكي (ملف مستقل)_files/_aistudio-iframe.js.تنزيل"></script></head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <button type="button" class="brand" id="brandBtn" aria-label="العودة للرئيسية">
+        <span class="brand-mark">م</span>
+        <span>مدارك</span>
+      </button>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <button type="button" class="nav-btn active" data-route="home">الرئيسية</button>
+        <button type="button" class="nav-btn" data-route="mistakes">
+          الأخطاء <span class="count-badge" id="mistakeCount" hidden="">0</span>
+        </button>
+        <button type="button" class="nav-btn" data-route="history">السجل</button>
+        <button type="button" class="icon-btn" id="themeBtn" title="تبديل المظهر">داكن</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="app"><section class="hero"><h1>اختر المادة وابدأ المذاكرة</h1><p>ملف واحد شامل يضم المواد الثلاث مع تصحيح ذكي فوري، شرح للأخطاء، وامتحانات موقتة تُحفظ محليًا على جهازك.</p></section><section class="grid-3"><button type="button" class="course-card teal" data-open-course="economics"><h2 style="font-size:21px;font-weight:800">الاقتصاد</h2><p style="margin:6px 0 0;color:var(--text-2);font-size:14px">المفاهيم، الناتج والمنفعة، العرض والطلب، التوازن، التكاليف والأسواق</p><div class="course-meta"><span>50 اختياري</span><span>· 13 مقالي</span><span>· 6 حالات</span></div><div style="margin-top:auto;padding-top:16px"><div class="row" style="font-size:13px;color:var(--text-3)"><span>الإتقان</span><strong style="color:var(--text)">0/50 (0%)</strong></div><div class="progress-bar"><div class="progress-fill teal" style="width:0%"></div></div></div></button><button type="button" class="course-card amber" data-open-course="marketing"><h2 style="font-size:21px;font-weight:800">التسويق</h2><p style="margin:6px 0 0;color:var(--text-2);font-size:14px">المفاهيم الأساسية، التجزئة والاستهداف، سلوك المستهلك، المزيج التسويقي 4Ps، والرقمي</p><div class="course-meta"><span>32 اختياري</span><span>· 8 مقالي</span><span>· 4 حالات</span></div><div style="margin-top:auto;padding-top:16px"><div class="row" style="font-size:13px;color:var(--text-3)"><span>الإتقان</span><strong style="color:var(--text)">0/32 (0%)</strong></div><div class="progress-bar"><div class="progress-fill amber" style="width:0%"></div></div></div></button><button type="button" class="course-card sky" data-open-course="logistics"><h2 style="font-size:21px;font-weight:800">اللوجستيات وسلاسل التوريد</h2><p style="margin:6px 0 0;color:var(--text-2);font-size:14px">سلسلة التوريد، الشراء والموردون، المخازن، النقل، التقنية، المخاطر وSCOR</p><div class="course-meta"><span>42 اختياري</span><span>· 8 مقالي</span><span>· 5 حالات</span></div><div style="margin-top:auto;padding-top:16px"><div class="row" style="font-size:13px;color:var(--text-3)"><span>الإتقان</span><strong style="color:var(--text)">0/42 (0%)</strong></div><div class="progress-bar"><div class="progress-fill sky" style="width:0%"></div></div></div></button></section><section class="card backup-bar"><span>تقدمك محفوظ تلقائيًا داخل هذا المتصفح. يمكنك حفظ نسخة احتياطية أو استعادتها على جهاز آخر.</span><div class="row-start"><button type="button" class="btn btn-secondary btn-sm" id="exportBtn">تصدير نسخة احتياطية</button><button type="button" class="btn btn-secondary btn-sm" id="importBtn">استيراد نسخة</button></div></section></main>
+
+  <footer class="footer">
+    مدارك · نسخة ملف مستقل تعمل دون اتصال بالإنترنت وتحفظ تقدمك تلقائيًا على هذا الجهاز.
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <input type="file" id="importFile" accept=".json,application/json" hidden="">
+
+  <script>
+    (function () {
+      'use strict';
+
+      const COURSES = [{"id":"economics","title":"الاقتصاد","subtitle":"المفاهيم، الناتج والمنفعة، العرض والطلب، التوازن، التكاليف والأسواق","sources":"اقتصاد .pdf","accent":"teal","topics":[{"id":"intro","heading":"1. علم الاقتصاد والحاجات والمشكلة الاقتصادية","summary":"يدرس الاقتصاد الاختيار وتخصيص الموارد المحدودة لإشباع حاجات متعددة. الحاجة قد تكون فطرية أو مكتسبة، وتتصف بالتعدد والتجدد والتنافس والتكامل والاختلاف بين الأفراد والمجتمعات. الندرة تفرض اختيارًا، ولكل اختيار تكلفة فرصة بديلة.","keyRule":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة.","flashQ":"ما التعريف الدقيق لتكلفة الفرصة البديلة؟","flashA":"قيمة أفضل بديل تم التخلي عنه عند اتخاذ قرار اقتصادي أو اختيار استخدام معين لمورد محدود."},{"id":"gdp","heading":"2. الناتج والمنفعة","summary":"الناتج المحلي الإجمالي قيمة السلع والخدمات النهائية المنتجة داخل حدود الدولة خلال مدة، بصرف النظر عن جنسية المنتج. يقيس النشاط والنمو ويعين على المقارنة. المنفعة الكلية مجموع الإشباع، والحدية الزيادة في الإشباع من وحدة إضافية.","keyRule":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية.","flashQ":"هل يدخل إنتاج شركة أجنبية تعمل داخل الدولة في الناتج المحلي الإجمالي؟","flashA":"نعم، لأن معيار الناتج المحلي الإجمالي جغرافي (مكان الإنتاج داخل الحدود) بصرف النظر عن جنسية المالك."},{"id":"demand","heading":"3. الطلب والعوامل المؤثرة","summary":"الطلب رغبة وقدرة واستعداد للشراء عند أسعار خلال فترة. قانون الطلب علاقة عكسية بين السعر والكمية المطلوبة مع ثبات العوامل الأخرى. الدخل والذوق وأسعار البدائل والمكملات والتوقعات وعدد المشترين تنقل المنحنى.","keyRule":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى.","flashQ":"ما أثر ارتفاع سعر القهوة على طلب السكر (سلعة مكملة)؟","flashA":"ينخفض طلب السكر وينتقل منحناه إلى اليسار مع ثبات العوامل الأخرى."},{"id":"supply","heading":"4. العرض وتوازن السوق","summary":"العرض الكمية التي يرغب المنتجون في بيعها ويستطيعون تقديمها عند أسعار مختلفة. غالبًا العلاقة طردية. يتحدد التوازن عند تقاطع العرض والطلب؛ أعلى سعر التوازن يظهر فائض عرض، وأقل منه يظهر فائض طلب.","keyRule":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب.","flashQ":"ماذا يحدث في السوق إذا كان السعر أقل من سعر التوازن؟","flashA":"تزيد الكمية المطلوبة على المعروضة (فائض طلب / عجز) مما يدفع السعر للارتفاع نحو التوازن."},{"id":"elasticity","heading":"5. المرونة وتحولات المنحنيات","summary":"مرونة الطلب السعرية تقيس استجابة الكمية المطلوبة لتغير السعر كنسبة مئوية. الحركة على المنحنى تنتج عن تغير سعر السلعة نفسها؛ أما تغير الدخل أو التقنية أو أسعار السلع الأخرى فينقل المنحنى كله.","keyRule":"سعر السلعة نفسها = حركة على المنحنى | أي عامل آخر = انتقال المنحنى بالكامل.","flashQ":"ما الفرق بين تغير الكمية المطلوبة وتغير الطلب؟","flashA":"تغير الكمية المطلوبة حركة على نفس المنحنى بسبب السعر؛ تغير الطلب انتقال المنحنى بسبب عامل غير سعري."},{"id":"costs","heading":"6. الإنتاج والتكاليف","summary":"التكاليف الثابتة لا تتغير إجمالًا مع النشاط داخل المدى الملائم؛ المتغيرة تتغير مع حجم الإنتاج. المتوسط = الإجمالي ÷ الكمية، والحدي = التغير في الإجمالي ÷ التغير في الكمية. قانون تناقص الغلة يصف تناقص الناتج الحدي عند إضافة وحدات متغيرة مع ثبات عوامل أخرى.","keyRule":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ.","flashQ":"ماذا يعني تناقص الغلة عند زيادة العمال؟","flashA":"أن الزيادة في الناتج (الناتج الحدي) من كل عامل إضافي بدأت تقل مع ثبات عوامل الإنتاج الأخرى."},{"id":"markets","heading":"7. أشكال السوق","summary":"المنافسة الكاملة: بائعون كثيرون وسلعة متجانسة وحرية دخول وخروج. الاحتكار: بائع واحد مع حواجز دخول. المنافسة الاحتكارية: منشآت كثيرة مع تمايز المنتج. احتكار القلة: عدد محدود من منشآت تتأثر قرارات كل منها بالآخر.","keyRule":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي.","flashQ":"ما السمة الفارقة بين المنافسة الكاملة والمنافسة الاحتكارية؟","flashA":"المنافسة الكاملة سلعها متجانسة تمامًا، بينما المنافسة الاحتكارية تتميز منتجاتها بالعلامة أو المواصفات."},{"id":"gdp_scope","heading":"8. الناتج المحلي والناتج القومي","summary":"الناتج المحلي الإجمالي يحسب قيمة الإنتاج النهائي داخل حدود الدولة خلال فترة، بصرف النظر عن جنسية مالك عناصر الإنتاج. الناتج القومي الإجمالي يربط القياس بإنتاج مواطني الدولة وعناصرها الاقتصادية وفق تعريف المقرر.","keyRule":"محلي = جغرافي (أين أُنتج؟) | قومي = ملكية وجنسية (لمن تعود عناصر الإنتاج؟).","flashQ":"كيف تختار بين الناتج المحلي والناتج القومي؟","flashA":"التركيز على مكان الإنتاج داخل الحدود = محلي؛ التركيز على مواطني الدولة وعناصرها = قومي."},{"id":"utility_law","heading":"9. المنفعة الكلية والحدية","summary":"المنفعة الكلية هي مجموع الإشباع من الوحدات المستهلكة، والمنفعة الحدية هي مقدار التغير في الإشباع عند إضافة وحدة. في المثال المعتاد تقل المنفعة الحدية مع تكرار استهلاك السلعة؛ لذلك لا تخلط بين انخفاض الزيادة الجديدة وانخفاض مجموع المنفعة مباشرة.","keyRule":"تناقص المنفعة الحدية لا يوقف زيادة المنفعة الكلية طالما الحدية موجبة.","flashQ":"إذا انخفضت المنفعة الحدية من 8 إلى 5، فهل تنخفض الكلية؟","flashA":"لا، الكلية ما زالت تزيد بمقدار +5؛ التناقص يحدث فقط في مقدار الزيادة الجديدة."},{"id":"elasticity_reading","heading":"10. تفسير المرونة","summary":"احسب مرونة الطلب السعرية بقسمة نسبة تغير الكمية المطلوبة على نسبة تغير السعر، ثم اقرأ القيمة المطلقة: أكبر من واحد طلب مرن، أقل من واحد غير مرن، ويساوي واحدًا مرونة وحدية.","keyRule":"|Ed| = |%ΔQ ÷ %ΔP| → أكبر من 1 مرن | أقل من 1 غير مرن | = 1 وحدي.","flashQ":"إذا ارتفع السعر 10% وانخفضت الكمية 5%، ما نوع الطلب؟","flashA":"القيمة المطلقة = 5% ÷ 10% = 0.5 (أقل من 1) إذن الطلب غير مرن."},{"id":"market_decision","heading":"11. قراءة المسائل والجداول الاقتصادية","summary":"ابدأ بتحديد العامل الذي تغير: سعر السلعة نفسها أم عامل آخر. حدّد هل النتيجة حركة على المنحنى أم انتقال للمنحنى، ثم استنتج اتجاه السعر والكمية عند التوازن. في مسائل التكاليف اكتب القانون أولًا ثم عوض بالأرقام.","keyRule":"حدد العامل ← حركة أم انتقال؟ ← الأثر على التوازن.","flashQ":"ما الخطوات الثلاث لحل سؤال تحول السوق؟","flashA":"تحديد هل المتغير سعر أم غير سعري ← اتجاه التحول ← أثره على سعر وكمية التوازن."}],"mcq":[{"id":"economics-mcq-1","courseId":"economics","topicId":"intro","level":"أساسي","prompt":"لماذا تظهر المشكلة الاقتصادية؟","choices":["لأن الإنتاج دائمًا فائض","لأن الحاجات محدودة والموارد بلا حد","لأن الموارد محدودة والحاجات متعددة وتنافسية","لأن الأسعار لا تتغير"],"correctIndex":2,"explanation":"الندرة وتعدد الحاجات تفرضان الاختيار.","ruleHint":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة."},{"id":"economics-mcq-2","courseId":"economics","topicId":"intro","level":"متوسط","prompt":"تكلفة الفرصة البديلة هي:","choices":["سعر السلعة نفسها","قيمة أفضل بديل تم التخلي عنه عند الاختيار","الربح المحاسبي","تكلفة الإعلان فقط"],"correctIndex":1,"explanation":"تقيس ما نتنازل عنه من أفضل فرصة بديلة.","ruleHint":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة."},{"id":"economics-mcq-3","courseId":"economics","topicId":"intro","level":"أساسي","prompt":"خصائص الحاجة قد تشمل:","choices":["الثبات وعدم التغير","الانتهاء دون إشباع","عدم التأثر بالمجتمع","التعدد والتجدد والتنافس والتكامل"],"correctIndex":3,"explanation":"هذه خصائص الحاجات المعروضة في المادة.","ruleHint":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة."},{"id":"economics-mcq-4","courseId":"economics","topicId":"intro","level":"متوسط","prompt":"الإشباع هو:","choices":["الشعور الناتج عن تلبية حاجة معينة","ندرة الموارد","زيادة السعر","إنتاج وحدة إضافية"],"correctIndex":0,"explanation":"الإشباع حالة تلبية الحاجة، والمنفعة تعبر عنه اقتصاديًا.","ruleHint":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة."},{"id":"economics-mcq-5","courseId":"economics","topicId":"intro","level":"تحدي","prompt":"عند اختيار وقت محدود بين الدراسة والعمل، ما الذي يحدد الكلفة الاقتصادية؟","choices":["المنفعة الكلية وحدها","أفضل فرصة تخلّيت عنها","عدد البائعين","كل الأموال في المجتمع"],"correctIndex":1,"explanation":"التكلفة البديلة ترتبط بأفضل استخدام بديل للوقت.","ruleHint":"المشكلة الاقتصادية = ندرة الموارد + تعدد الحاجات ← اختيار ← تكلفة فرصة بديلة."},{"id":"economics-mcq-6","courseId":"economics","topicId":"gdp","level":"أساسي","prompt":"الناتج المحلي الإجمالي يقيس قيمة:","choices":["مخزون المتاجر في يوم واحد","أجور المواطنين بالخارج فقط","كل السلع الوسيطة المتداولة عالميًا","السلع والخدمات النهائية المنتجة داخل الدولة خلال فترة"],"correctIndex":3,"explanation":"يركز GDP على الإنتاج النهائي داخل الحدود خلال مدة محددة.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-7","courseId":"economics","topicId":"gdp","level":"متوسط","prompt":"إذا أنتجت شركة أجنبية داخل الدولة، يدخل إنتاجها في:","choices":["ناتج دولة مالك الشركة فقط دائمًا","المنفعة الحدية","الناتج المحلي للدولة","لا يدخل في أي ناتج"],"correctIndex":2,"explanation":"المحلي يعتمد على مكان الإنتاج لا جنسية المالك.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-8","courseId":"economics","topicId":"gdp","level":"أساسي","prompt":"المنفعة الكلية تعني:","choices":["مجموع الإشباع من الوحدات المستهلكة","الإشباع من آخر وحدة فقط","عدد المنتجين","سعر التوازن"],"correctIndex":0,"explanation":"الكلية تجمع المنافع المحققة من الكمية المستهلكة.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-9","courseId":"economics","topicId":"gdp","level":"متوسط","prompt":"المنفعة الحدية هي:","choices":["الفرق بين الناتج المحلي والقومي","الكمية التي يعرضها المنتج","مجموع كل التكاليف الثابتة","التغير في المنفعة الكلية نتيجة استهلاك وحدة إضافية"],"correctIndex":3,"explanation":"تقيس إسهام وحدة إضافية في الإشباع.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-10","courseId":"economics","topicId":"gdp","level":"تحدي","prompt":"إذا كانت المنفعة الكلية عند 3 وحدات 24 وعند 4 وحدات 29، فالمنفعة الحدية للوحدة الرابعة:","choices":["24","53","5","29"],"correctIndex":2,"explanation":"المنفعة الحدية = 29 − 24 = 5.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-11","courseId":"economics","topicId":"demand","level":"أساسي","prompt":"الطلب الاقتصادي يتطلب:","choices":["رغبة وقدرة واستعداد للشراء","رغبة بلا قدرة","قدرة بلا رغبة","إعلان المنتج فقط"],"correctIndex":0,"explanation":"الرغبة وحدها لا تصبح طلبًا دون قدرة واستعداد.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-12","courseId":"economics","topicId":"demand","level":"أساسي","prompt":"قانون الطلب يفترض غالبًا أن العلاقة بين السعر والكمية المطلوبة:","choices":["ثابتة لا تتغير","عكسية مع ثبات العوامل الأخرى","طردية دائمًا","غير مرتبطة"],"correctIndex":1,"explanation":"ارتفاع السعر يخفض الكمية المطلوبة غالبًا مع ثبات المحددات الأخرى.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-13","courseId":"economics","topicId":"demand","level":"متوسط","prompt":"انخفاض دخل المستهلك قد يرفع الطلب على سلعة رديئة؛ هذا يؤدي إلى:","choices":["ثبات كل شيء","انخفاض العرض بالضرورة","حركة على منحنى العرض فقط","انتقال منحنى الطلب إلى اليمين"],"correctIndex":3,"explanation":"زيادة الطلب عند كل سعر تنقل منحنى الطلب يمينًا.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-14","courseId":"economics","topicId":"demand","level":"متوسط","prompt":"إذا انخفض سعر القهوة، فما المتوقع في الطلب على السكر المكمل لها؟","choices":["لا يتغير مطلقًا","يزداد طلب السكر غالبًا","ينخفض طلب السكر حتمًا","يتحول عرض السكر"],"correctIndex":1,"explanation":"انخفاض سعر سلعة قد يرفع طلب مكملاتها.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-15","courseId":"economics","topicId":"demand","level":"تحدي","prompt":"ارتفاع سعر سلعة بديلة يؤدي غالبًا إلى:","choices":["زيادة تكلفتها الثابتة","انخفاض عرضها تلقائيًا","زيادة الطلب على السلعة محل الدراسة","إلغاء التوازن"],"correctIndex":2,"explanation":"المستهلكون قد يتحولون إلى البديل الذي بقي سعره أقل نسبيًا.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-16","courseId":"economics","topicId":"supply","level":"أساسي","prompt":"العرض هو الكمية التي:","choices":["يرغب المنتجون ويستطيعون بيعها عند أسعار مختلفة","أنتجت تاريخيًا","يرغب المستهلكون بشرائها فقط","تخزن في كل المخازن"],"correctIndex":0,"explanation":"العرض يجمع الرغبة والقدرة على البيع خلال مدة.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-17","courseId":"economics","topicId":"supply","level":"أساسي","prompt":"قانون العرض يصف غالبًا علاقة:","choices":["ثابتة بين السعر والدخل","طردية بين السعر والكمية المعروضة","لا علاقة بينهما","عكسية بين السعر والكمية المعروضة دائمًا"],"correctIndex":1,"explanation":"ارتفاع السعر يحفز المنتج على عرض كمية أكبر في العادة.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-18","courseId":"economics","topicId":"supply","level":"متوسط","prompt":"تحسن التقنية التي تخفض تكلفة الإنتاج ينقل العرض:","choices":["إلى اليمين/يزيد عند كل سعر","إلى اليسار حتمًا","ينقل الطلب وحده","لا يؤثر في العرض"],"correctIndex":0,"explanation":"انخفاض التكلفة يسمح بعرض أكبر عند السعر نفسه.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-19","courseId":"economics","topicId":"supply","level":"متوسط","prompt":"إذا كان السعر السوقي أعلى من سعر التوازن، يظهر غالبًا:","choices":["فائض طلب","نقص المعروض فقط","فائض عرض","تساوي صفر إنتاج"],"correctIndex":2,"explanation":"السعر الأعلى يحفز العرض ويقلل الطلب نسبيًا.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-20","courseId":"economics","topicId":"supply","level":"متوسط","prompt":"إذا كان السعر أقل من سعر التوازن، تظهر:","choices":["زيادة العرض على الطلب","وفرة غير محدودة","تكلفة حدية سالبة","زيادة الكمية المطلوبة على المعروضة"],"correctIndex":3,"explanation":"السعر المنخفض يخلق فائض طلب أو نقصًا في السوق.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-21","courseId":"economics","topicId":"supply","level":"تحدي","prompt":"يتحدد سعر وكمية التوازن عند:","choices":["تقاطع منحنيي العرض والطلب","أدنى كمية منتجة","أعلى نقطة في منحنى الطلب","تقاطع متوسط التكلفة مع الثابت"],"correctIndex":0,"explanation":"نقطة التقاطع تحقق تساوي الكمية المطلوبة والمعروضة.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-22","courseId":"economics","topicId":"elasticity","level":"أساسي","prompt":"مرونة الطلب السعرية تقيس:","choices":["عدد الموردين","قيمة الناتج المحلي","استجابة الكمية المطلوبة لتغير السعر","معدل دوران المخزون"],"correctIndex":2,"explanation":"تربط نسبة التغير في الكمية المطلوبة بنسبة التغير في السعر.","ruleHint":"سعر السلعة نفسها = حركة على المنحنى | أي عامل آخر = انتقال المنحنى بالكامل."},{"id":"economics-mcq-23","courseId":"economics","topicId":"elasticity","level":"متوسط","prompt":"الحركة على منحنى الطلب تنتج عن تغير:","choices":["دخل المستهلك فقط","التقنية فقط","عدد السكان فقط","سعر السلعة نفسها"],"correctIndex":3,"explanation":"تغير سعر السلعة يغير الكمية المطلوبة على المنحنى ذاته.","ruleHint":"سعر السلعة نفسها = حركة على المنحنى | أي عامل آخر = انتقال المنحنى بالكامل."},{"id":"economics-mcq-24","courseId":"economics","topicId":"elasticity","level":"متوسط","prompt":"ارتفاع الدخل وتحول رغبة المستهلكين يسبب عادة:","choices":["تغير تكلفة ثابتة فقط","تحول منحنى الطلب","ثبات منحنى الطلب دائمًا","حركة على منحنى العرض"],"correctIndex":1,"explanation":"المحددات غير السعرية تغير الطلب كله.","ruleHint":"سعر السلعة نفسها = حركة على المنحنى | أي عامل آخر = انتقال المنحنى بالكامل."},{"id":"economics-mcq-25","courseId":"economics","topicId":"elasticity","level":"تحدي","prompt":"سلعة ضرورية قليلة البدائل غالبًا يكون طلبها:","choices":["أكثر مرونة من كل السلع","عرضًا لا طلبًا","أقل مرونة نسبيًا","صفرًا دائمًا"],"correctIndex":2,"explanation":"قلة البدائل والضرورة تحدان من استجابة الكمية للسعر.","ruleHint":"سعر السلعة نفسها = حركة على المنحنى | أي عامل آخر = انتقال المنحنى بالكامل."},{"id":"economics-mcq-26","courseId":"economics","topicId":"costs","level":"أساسي","prompt":"التكلفة الثابتة الكلية داخل المدى الملائم:","choices":["تظل ثابتة مع تغير حجم النشاط","تتغير بنفس نسبة الإنتاج","تساوي صفرًا دائمًا","هي سعر بيع الوحدة"],"correctIndex":0,"explanation":"الثابتة لا تتغير إجمالًا داخل المدى المناسب.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-27","courseId":"economics","topicId":"costs","level":"متوسط","prompt":"التكلفة الحدية تساوي:","choices":["التكلفة الكلية ÷ السعر","الثابتة + المتغيرة للوحدة","الإيراد ÷ عدد العمال","التغير في التكلفة الكلية ÷ التغير في الناتج"],"correctIndex":3,"explanation":"تُحسب من تغير التكلفة بالنسبة لتغير الكمية.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-28","courseId":"economics","topicId":"costs","level":"متوسط","prompt":"قانون تناقص الغلة يحدث عندما:","choices":["تزداد كل التكاليف الثابتة","يتناقص الناتج الحدي مع إضافة وحدات متغيرة وثبات عوامل أخرى","تختفي الموارد","ينعدم الطلب"],"correctIndex":1,"explanation":"لا يعني انخفاض الناتج الكلي فورًا؛ بل تراجع الزيادة الحدية عند ظروف محددة.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-29","courseId":"economics","topicId":"costs","level":"تحدي","prompt":"إذا ارتفع إجمالي التكلفة من 500 إلى 620 مع زيادة الإنتاج 10 وحدات، فالتكلفة الحدية المتوسطة للزيادة:","choices":["62","120","50","12"],"correctIndex":3,"explanation":"التغير 120 ÷ 10 = 12 لكل وحدة إضافية في المتوسط.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-30","courseId":"economics","topicId":"markets","level":"أساسي","prompt":"سوق المنافسة الكاملة يتصف عادة بـ:","choices":["بائع واحد وحاجز دخول","عدد كبير وسلعة متجانسة وحرية الدخول والخروج","بائعين اثنين فقط دائمًا","سلع فريدة بلا معلومات"],"correctIndex":1,"explanation":"هذه من الخصائص الأساسية للمنافسة الكاملة.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."},{"id":"economics-mcq-31","courseId":"economics","topicId":"markets","level":"متوسط","prompt":"وجود بائع واحد وحواجز دخول قوية يمثل:","choices":["منافسة احتكارية","منافسة كاملة","احتكارًا","طلبًا مرنًا"],"correctIndex":2,"explanation":"الاحتكار يتميز بمورد واحد أو مسيطر مع حواجز دخول.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."},{"id":"economics-mcq-32","courseId":"economics","topicId":"markets","level":"متوسط","prompt":"تمييز العلامات والمنتجات مع عدد منشآت كثيرة يصف غالبًا:","choices":["المنافسة الاحتكارية","سوق الموارد","المنافسة الكاملة المتجانسة","الاحتكار التام"],"correctIndex":0,"explanation":"تتميز المنافسة الاحتكارية بتمايز المنتجات ومنشآت متعددة.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."},{"id":"economics-mcq-33","courseId":"economics","topicId":"markets","level":"تحدي","prompt":"في احتكار القلة، قرارات المنشأة مهمة لأن:","choices":["المستهلك يحدد الإنتاج مباشرة","المنتج متجانس دائمًا ولا يتغير السعر","لا توجد منافسة","عدد المنشآت محدود وكل منشأة تتأثر برد فعل المنافسين"],"correctIndex":3,"explanation":"التفاعل الاستراتيجي بين عدد قليل من المنشآت عنصر أساسي.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."},{"id":"economics-mcq-34","courseId":"economics","topicId":"gdp","level":"أساسي","prompt":"الناتج المحلي الإجمالي يهتم أساسًا بـ:","choices":["قيمة السلع الوسيطة وحدها","إيرادات الحكومة فقط","قيمة الإنتاج النهائي داخل حدود الدولة خلال مدة","دخل كل مواطن أينما أنتج فقط"],"correctIndex":2,"explanation":"المعيار الأساسي هنا هو مكان الإنتاج: داخل حدود الدولة.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-35","courseId":"economics","topicId":"gdp_scope","level":"متوسط","prompt":"ما السؤال الذي يساعدك على التمييز بين المحلي والقومي؟","choices":["أين تم الإنتاج، أم لمن تعود عناصر الإنتاج وفق تعريف المقرر؟","هل السلعة كبيرة أم صغيرة؟","هل السعر ثابت أم متغير؟","هل المنتج معلن عنه؟"],"correctIndex":0,"explanation":"ابدأ بالمكان عند المحلي، وبصلة الإنتاج بالمواطنين وعناصرهم عند القومي.","ruleHint":"محلي = جغرافي (أين أُنتج؟) | قومي = ملكية وجنسية (لمن تعود عناصر الإنتاج؟)."},{"id":"economics-mcq-36","courseId":"economics","topicId":"gdp","level":"متوسط","prompt":"إذا ارتفعت قيمة الإنتاج النهائي داخل الدولة خلال السنة، فما المؤشر الذي يعكس ذلك مباشرة؟","choices":["عدد الموردين فقط","الناتج المحلي الإجمالي","سعر سلعة واحدة فقط","كمية المخزون الختامي وحدها"],"correctIndex":1,"explanation":"الناتج المحلي يقيس قيمة الإنتاج النهائي داخل حدود الدولة خلال مدة.","ruleHint":"GDP = إنتاج نهائي + داخل الحدود + خلال فترة | المنفعة الحدية = Δ الكلية ÷ Δ الكمية."},{"id":"economics-mcq-37","courseId":"economics","topicId":"utility_law","level":"متوسط","prompt":"إذا قلت الزيادة في الإشباع من كل وحدة إضافية، فهذا يشير إلى:","choices":["تناقص المنفعة الحدية","تحول العرض إلى اليمين","زيادة السعر تلقائيًا","اختفاء المنفعة الكلية بالضرورة"],"correctIndex":0,"explanation":"المنفعة الحدية هي الزيادة من الوحدة الإضافية؛ تناقصها لا يعني أن الكلية أصبحت صفرًا.","ruleHint":"تناقص المنفعة الحدية لا يوقف زيادة المنفعة الكلية طالما الحدية موجبة."},{"id":"economics-mcq-38","courseId":"economics","topicId":"demand","level":"متوسط","prompt":"إذا ارتفع سعر سلعة مكملة لسلعة أخرى، فما المتوقع لطلب السلعة الأخرى؟","choices":["يزداد طلبها حتمًا","ينخفض طلبها غالبًا","يتحول عرضها فقط","لا يمكن أن يتأثر الطلب"],"correctIndex":1,"explanation":"ارتفاع سعر المكمل يجعل استخدام السلعتين معًا أعلى تكلفة فينخفض الطلب غالبًا.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-39","courseId":"economics","topicId":"demand","level":"متوسط","prompt":"انخفاض سعر سلعة بديلة يجعل الطلب على السلعة محل الدراسة غالبًا:","choices":["يزداد بسبب زيادة تكاليف الإنتاج","يتحول منحنى العرض فقط","ينخفض بسبب انتقال بعض المشترين للبديل الأرخص","لا يتغير أبدًا"],"correctIndex":2,"explanation":"البديل الأرخص يجذب بعض المشترين فيتحرك منحنى الطلب.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-40","courseId":"economics","topicId":"demand","level":"أساسي","prompt":"ارتفاع دخل المستهلك يزيد الطلب على سلعة عادية، فيتحرك منحنى الطلب غالبًا:","choices":["إلى اليسار","على منحنى العرض فقط","لا يتحرك","إلى اليمين"],"correctIndex":3,"explanation":"زيادة الدخل ترفع الطلب على السلعة العادية عند كل سعر.","ruleHint":"علاقة عكسية مع السعر (حركة على المنحنى) | العوامل الأخرى (الدخل، الذوق، البدائل) تنقل المنحنى."},{"id":"economics-mcq-41","courseId":"economics","topicId":"supply","level":"متوسط","prompt":"انخفاض تكلفة مدخلات الإنتاج يؤدي غالبًا إلى:","choices":["زيادة العرض وانتقال منحناه إلى اليمين","نقص العرض وانتقاله إلى اليسار","حركة على منحنى الطلب بسبب سعر السلعة","نقص الطلب مباشرة"],"correctIndex":0,"explanation":"انخفاض التكلفة يشجع المنتجين على تقديم كميات أكبر عند كل سعر.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-42","courseId":"economics","topicId":"supply","level":"أساسي","prompt":"عندما يكون السعر الجاري أعلى من سعر التوازن، يظهر غالبًا:","choices":["اختفاء المنتجين","فائض طلب","فائض عرض","توازن تلقائي دائم"],"correctIndex":2,"explanation":"السعر الأعلى من التوازن يجعل الكمية المعروضة أكبر من المطلوبة.","ruleHint":"سعر > التوازن ← فائض عرض | سعر < التوازن ← فائض طلب."},{"id":"economics-mcq-43","courseId":"economics","topicId":"elasticity_reading","level":"متوسط","prompt":"إذا كانت القيمة المطلقة لمرونة الطلب السعرية 1.6، فالطلب:","choices":["عديم المرونة","غير مرن","وحدي المرونة","مرن"],"correctIndex":3,"explanation":"القيمة المطلقة الأكبر من الواحد تعني استجابة نسبية كبيرة للكمية.","ruleHint":"|Ed| = |%ΔQ ÷ %ΔP| → أكبر من 1 مرن | أقل من 1 غير مرن | = 1 وحدي."},{"id":"economics-mcq-44","courseId":"economics","topicId":"elasticity_reading","level":"متوسط","prompt":"ارتفع السعر 10% وانخفضت الكمية المطلوبة 5%. ما القيمة المطلقة التقريبية للمرونة؟","choices":["15","0.5","2","5"],"correctIndex":1,"explanation":"المرونة = 5% ÷ 10% = 0.5؛ والطلب غير مرن.","ruleHint":"|Ed| = |%ΔQ ÷ %ΔP| → أكبر من 1 مرن | أقل من 1 غير مرن | = 1 وحدي."},{"id":"economics-mcq-45","courseId":"economics","topicId":"market_decision","level":"أساسي","prompt":"تغير سعر السلعة نفسها مع ثبات بقية العوامل يسبب:","choices":["تغير الدخل القومي مباشرة","حركة على منحنى الطلب","انتقال منحنى الطلب كله","انتقال منحنى العرض دائمًا"],"correctIndex":1,"explanation":"سعر السلعة نفسها يغيّر الكمية المطلوبة على المنحنى.","ruleHint":"حدد العامل ← حركة أم انتقال؟ ← الأثر على التوازن."},{"id":"economics-mcq-46","courseId":"economics","topicId":"costs","level":"أساسي","prompt":"أي بند يمثل تكلفة ثابتة في المدى الملائم؟","choices":["إيجار المنشأة الذي لا يتغير مع تغير الإنتاج","عمولة لكل قطعة مباعة","مواد خام تزيد مع كل وحدة","تغليف كل وحدة إضافية"],"correctIndex":0,"explanation":"التكلفة الثابتة لا تتغير إجمالًا مع النشاط داخل المدى الملائم.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-47","courseId":"economics","topicId":"costs","level":"متوسط","prompt":"إذا زاد الإنتاج من 100 إلى 120 وحدة، وزادت التكلفة الكلية من 900 إلى 1,000، فالتكلفة الحدية لكل وحدة إضافية تساوي:","choices":["1,000","20","5","100"],"correctIndex":2,"explanation":"التكلفة الحدية = (1,000 − 900) ÷ (120 − 100) = 5.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-48","courseId":"economics","topicId":"costs","level":"أساسي","prompt":"التكلفة المتغيرة عادةً:","choices":["تبقى ثابتة إجمالًا مهما تغير النشاط","تساوي الربح دائمًا","لا تدخل ضمن تكلفة الوحدة","تتغير مع حجم الإنتاج"],"correctIndex":3,"explanation":"المواد المباشرة مثال على بند يتغير مع حجم النشاط.","ruleHint":"التكلفة المتوسطة = TC ÷ Q | التكلفة الحدية MC = ΔTC ÷ ΔQ."},{"id":"economics-mcq-49","courseId":"economics","topicId":"markets","level":"متوسط","prompt":"أي سمة أقرب للمنافسة الكاملة وفق المقرر؟","choices":["عدد قليل يتابع قرارات المنافسين","عدد كبير من البائعين وسلعة متجانسة وحرية دخول وخروج","بائع واحد وحواجز دخول","منشآت كثيرة وسلع متميزة فقط"],"correctIndex":1,"explanation":"هذه السمات تميز نموذج المنافسة الكاملة.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."},{"id":"economics-mcq-50","courseId":"economics","topicId":"markets","level":"تحدي","prompt":"تفاعل القرارات بين عدد محدود من المنشآت يصف غالبًا:","choices":["الاحتكار الطبيعي في كل حالة","المنافسة الكاملة","المنافسة الاحتكارية فقط","احتكار القلة"],"correctIndex":3,"explanation":"في احتكار القلة تؤثر قرارات المنشأة في المنافسين وتتأثر بها.","ruleHint":"كاملة = متجانس | احتكار = بائع واحد | احتكارية = تمايز | قلة = تفاعل استراتيجي."}],"essays":[{"id":"economics-essay-1","courseId":"economics","topicId":"intro","prompt":"اشرح المشكلة الاقتصادية واربطها بالندرة والاختيار وتكلفة الفرصة.","modelAnswer":"الموارد محدودة مقارنة بحاجات متعددة ومتجددة ومتنافسة، لذلك لا يمكن إشباع كل الحاجات في وقت واحد. يختار الفرد أو المجتمع استخدامًا للموارد، وتكون تكلفة الفرصة أفضل بديل تم التخلي عنه.","rubric":["الندرة","تعدد الحاجات","الاختيار والفرصة البديلة"],"keywords":[["الندرة"],["تعدد","الحاجات","بحاجات","متعددة"],["الاختيار","والفرصة","البديلة","الفرصة","بديل"]]},{"id":"economics-essay-2","courseId":"economics","topicId":"intro","prompt":"اذكر خصائص الحاجات ووضح كيف تختلف بين الأفراد والمجتمعات.","modelAnswer":"الحاجات متعددة ومتجددة وتتفاوت في الأهمية وتتزاحم أو تتكامل، كما تختلف باختلاف الدخل والثقافة والزمان والمكان. تلبية حاجة قد تزيد أو تقلل أهمية حاجة أخرى.","rubric":["ثلاث خصائص","عامل اختلاف","مثال أو علاقة"],"keywords":[["الحاجات","متعددة","ومتجددة","وتتفاوت","الأهمية","وتتزاحم"],["عامل","اختلاف","باختلاف"],["علاقة"]]},{"id":"economics-essay-3","courseId":"economics","topicId":"gdp","prompt":"عرّف الناتج المحلي الإجمالي واذكر استخدامين له.","modelAnswer":"هو قيمة السلع والخدمات النهائية المنتجة داخل الحدود خلال فترة معينة. يستخدم لمتابعة النشاط والنمو، ومقارنة أداء الاقتصاد عبر الفترات أو بين الاقتصادات، مع مراعاة أن الرقم وحده لا يصف توزيع الدخل أو الرفاه كله.","rubric":["تعريف","الحدود والفترة والنهائي","استخدامان"],"keywords":[["قيمة","السلع","والخدمات","النهائية","المنتجة","داخل"],["الحدود","والفترة","والنهائي","النهائية","فترة","والنمو"],["استخدامان"]]},{"id":"economics-essay-4","courseId":"economics","topicId":"gdp","prompt":"قارن بين المنفعة الكلية والحدية، ووضح الإشباع.","modelAnswer":"المنفعة الكلية مجموع الإشباع من كمية مستهلكة، والحدية تغير الكلية عند استهلاك وحدة إضافية. الإشباع هو تلبية الحاجة، وقد تتناقص المنفعة الحدية مع تكرار الاستهلاك.","rubric":["تعريف الكلية","تعريف الحدية","مثال حسابي أو تفسيري"],"keywords":[["الكلية"],["الحدية","والحدية"],["حسابي","تفسيري"]]},{"id":"economics-essay-5","courseId":"economics","topicId":"demand","prompt":"اشرح قانون الطلب والعوامل غير السعرية المؤثرة في الطلب.","modelAnswer":"العلاقة بين السعر والكمية المطلوبة عكسية مع ثبات العوامل الأخرى. يتغير الطلب بسبب الدخل والذوق وعدد المشترين والتوقعات وأسعار السلع البديلة والمكملة. تغير السعر حركة على المنحنى، وتغير محدد آخر ينقله.","rubric":["قانون الطلب","ثلاثة محددات","تمييز الحركة عن التحول"],"keywords":[["قانون","الطلب"],["محددات","محدد"],["تمييز","الحركة","التحول","حركة"]]},{"id":"economics-essay-6","courseId":"economics","topicId":"supply","prompt":"اشرح قانون العرض ومحدداته وكيف يتكون توازن السوق.","modelAnswer":"العرض عادة علاقة طردية بين السعر والكمية المعروضة. يتأثر بالتقنية وتكاليف المدخلات والضرائب وعدد المنتجين والتوقعات. يتوازن السوق حيث تتساوى الكميتان عند تقاطع العرض والطلب؛ السعر الأعلى يخلق فائض عرض والأقل فائض طلب.","rubric":["قانون العرض","ثلاثة محددات","تعريف التوازن والفائض/العجز"],"keywords":[["قانون","العرض","عرض"],["محددات"],["التوازن","والفائض","العجز","يتوازن","فائض"]]},{"id":"economics-essay-7","courseId":"economics","topicId":"elasticity","prompt":"ما مرونة الطلب السعرية؟ وما العوامل التي تجعل الطلب أكثر أو أقل مرونة؟","modelAnswer":"تقيس نسبة استجابة الكمية المطلوبة إلى نسبة تغير السعر. يتأثر مقدارها بتوفر البدائل، وضرورة السلعة، ونسبة الإنفاق من الدخل، والوقت المتاح للتكيف. السلع ذات البدائل والإنفاق الكبير تكون أكثر استجابة غالبًا.","rubric":["تعريف أو صيغة","عاملان","تفسير مثال"],"keywords":[["صيغة"],["عاملان"],["تفسير"]]},{"id":"economics-essay-8","courseId":"economics","topicId":"costs","prompt":"ميّز بين التكاليف الثابتة والمتغيرة والمتوسطة والحدية.","modelAnswer":"الثابتة لا تتغير إجمالًا داخل المدى الملائم، والمتغيرة ترتبط بحجم الإنتاج. المتوسط يساوي إجمالي التكلفة على الوحدات، والحدي يقيس التغير في التكلفة عند إنتاج وحدات إضافية.","rubric":["الثابتة والمتغيرة","المتوسطة","الحدية"],"keywords":[["الثابتة","والمتغيرة","التغير"],["المتوسطة","المتوسط"],["الحدية"]]},{"id":"economics-essay-9","courseId":"economics","topicId":"costs","prompt":"اشرح قانون تناقص الغلة بجدول أو مثال.","modelAnswer":"عند ثبات بعض عناصر الإنتاج وإضافة عنصر متغير، قد ترتفع الزيادة في الناتج أولًا ثم تبدأ في التناقص. القانون يتناول الناتج الحدي لا يعني أن الناتج الكلي ينخفض مباشرة.","rubric":["شرط ثبات العوامل","تغير الناتج الحدي","تفسير الفرق عن الناتج الكلي"],"keywords":[["شرط","ثبات","العوامل"],["تغير","الناتج","الحدي","متغير"],["تفسير","الفرق","الناتج","الكلي"]]},{"id":"economics-essay-10","courseId":"economics","topicId":"markets","prompt":"قارن بين المنافسة الكاملة والاحتكار والمنافسة الاحتكارية واحتكار القلة.","modelAnswer":"المنافسة الكاملة منشآت كثيرة وسلع متجانسة ودخول سهل. الاحتكار بائع واحد أو مسيطر مع حواجز. المنافسة الاحتكارية منشآت كثيرة ومنتجات متمايزة. احتكار القلة يضم عددًا محدودًا تتأثر قراراته الاستراتيجية بعضها ببعض.","rubric":["أربع صور","خصائص مميزة","مثال أو أثر على المنافسة"],"keywords":[["المنافسة","الكاملة","منشآت","كثيرة","وسلع","متجانسة"],["مميزة"],["المنافسة"]]},{"id":"economics-essay-11","courseId":"economics","topicId":"gdp_scope","prompt":"ميّز بين الناتج المحلي الإجمالي والناتج القومي الإجمالي، واذكر معيار التمييز.","modelAnswer":"يقيس الناتج المحلي قيمة الإنتاج النهائي داخل حدود الدولة بغض النظر عن جنسية المنتج. أما القومي فيرتبط بإنتاج مواطني الدولة وعناصرها الاقتصادية.","rubric":["تعريف المحلي ومكان الإنتاج","تعريف القومي وفق المقرر","تطبيق معيار التمييز على حالة"],"keywords":[["المحلي","ومكان","الإنتاج","بإنتاج"],["القومي"],["تطبيق","معيار","التمييز"]]},{"id":"economics-essay-12","courseId":"economics","topicId":"elasticity_reading","prompt":"اذكر خطوات حساب مرونة الطلب السعرية ثم فسّر حالة بلغ معاملها 0.5.","modelAnswer":"أحسب نسبة تغير الكمية المطلوبة، وأقسمها على نسبة تغير السعر، ثم أستخدم القيمة المطلقة. إذا كانت 0.5 فهي أقل من الواحد، فيكون الطلب غير مرن.","rubric":["نسبة تغير الكمية","نسبة تغير السعر وطريقة القسمة","تفسير قيمة أقل من الواحد"],"keywords":[["نسبة","تغير","الكمية"],["نسبة","تغير","السعر","وطريقة","القسمة","وأقسمها"],["تفسير","قيمة","أقل","الواحد","القيمة"]]},{"id":"economics-essay-13","courseId":"economics","topicId":"costs","prompt":"تكلفة الإنتاج الكلية ارتفعت من 1,200 إلى 1,500 عندما زاد الإنتاج من 200 إلى 250 وحدة. احسب التكلفة الحدية.","modelAnswer":"التغير في التكلفة = 300. التغير في الإنتاج = 50. التكلفة الحدية = 300 ÷ 50 = 6 وحدات نقدية.","rubric":["حساب تغير التكلفة","حساب تغير الإنتاج","القانون والنتيجة الصحيحة"],"keywords":[["حساب","تغير","التكلفة","التغير"],["حساب","تغير","الإنتاج","التغير"],["القانون","والنتيجة","الصحيحة"]]}],"cases":[{"id":"economics-case-1","courseId":"economics","topicId":"supply","title":"تغير تقنية","scenario":"تقنية جديدة خفضت تكلفة إنتاج المياه المعبأة. اشرح أثرها المتوقع في منحنى العرض وسعر وكمية التوازن.","modelKey":"يزداد العرض عند كل سعر فينتقل منحناه إلى اليمين؛ مع ثبات الطلب ينخفض سعر التوازن وتزداد كمية التوازن غالبًا.","rubric":["انتقال منحنى العرض لليمين","انخفاض سعر التوازن","زيادة كمية التوازن"],"keywords":[["انتقال","منحنى","العرض","لليمين","منحناه","اليمين"],["انخفاض","سعر","التوازن"],["زيادة","كمية","التوازن"]]},{"id":"economics-case-2","courseId":"economics","topicId":"demand","title":"سلعة مكملة","scenario":"ارتفع سعر القهوة، والسكر مكمل لها. ما المتوقع في طلب السكر؟","modelKey":"قد ينخفض طلب السكر وينتقل منحناه إلى اليسار بسبب انخفاض شراء القهوة، مع ثبات العوامل الأخرى.","rubric":["انخفاض طلب السكر","انتقال المنحنى لليسار","شرط ثبات العوامل"],"keywords":[["انخفاض","طلب","السكر"],["انتقال","المنحنى","لليسار","منحناه","اليسار"],["شرط","ثبات","العوامل"]]},{"id":"economics-case-3","courseId":"economics","topicId":"supply","title":"جدول توازن","scenario":"عند سعر 10: الطلب 80 والعرض 40، وعند سعر 20: الطلب 50 والعرض 70. بين اتجاه تعديل السعر.","modelKey":"عند 10 يوجد فائض طلب فيدفع السعر للصعود. عند 20 يوجد فائض عرض فيضغط السعر للهبوط. التوازن بين السعرين.","rubric":["فائض طلب عند 10","فائض عرض عند 20","التوازن بين السعرين"],"keywords":[["فائض","طلب"],["فائض","عرض"],["التوازن","السعرين","السعر"]]},{"id":"economics-case-4","courseId":"economics","topicId":"costs","title":"تكلفة إنتاج","scenario":"زادت التكلفة الكلية من 500 إلى 620 عند ارتفاع الإنتاج من 40 إلى 50 وحدة. احسب التكلفة الحدية.","modelKey":"التغير في التكلفة 120 والتغير في الكمية 10؛ التكلفة الحدية = 120 ÷ 10 = 12 للوحدة.","rubric":["التغير في التكلفة 120","التغير في الكمية 10","النتيجة 12 للوحدة"],"keywords":[["التغير","التكلفة","120","والتغير"],["التغير","الكمية","والتغير"],["النتيجة","للوحدة"]]},{"id":"economics-case-5","courseId":"economics","topicId":"costs","title":"تناقص الغلة","scenario":"زاد العمال من 4 إلى 5 فارتفع الناتج من 50 إلى 65، ثم إلى 6 فأصبح الناتج 75. هل ظهر تناقص الغلة؟","modelKey":"المنتج الحدي للعامل الخامس 15، وللسادس 10. الزيادة الحدية تناقصت فظهر قانون تناقص الغلة.","rubric":["الناتج الحدي للخامس 15","الناتج الحدي للسادس 10","إثبات تناقص الغلة"],"keywords":[["الناتج","الحدي","للخامس","الخامس","الحدية"],["الناتج","الحدي","للسادس","وللسادس","الحدية"],["إثبات","تناقص","الغلة","تناقصت"]]},{"id":"economics-case-6","courseId":"economics","topicId":"supply","title":"جدول التوازن","scenario":"عند سعر 10 المطلوبة 80 والمعروضة 50. عند سعر 15 المطلوبة 60 والمعروضة 60. حدد التوازن وما يحدث عند 10.","modelKey":"يتحقق التوازن عند سعر 15 وكمية 60. عند السعر 10 يوجد فائض طلب مقداره 30 وحدة يضغط نحو الصعود.","rubric":["التوازن عند سعر 15 وكمية 60","فائض طلب 30 وحدة","اتجاه السعر للصعود"],"keywords":[["التوازن","سعر","وكمية","السعر"],["فائض","طلب","وحدة"],["اتجاه","السعر","للصعود","سعر","الصعود"]]}]},{"id":"marketing","title":"التسويق","subtitle":"المفاهيم الأساسية، التجزئة والاستهداف، سلوك المستهلك، المزيج التسويقي 4Ps، والرقمي","sources":"مقرر أساسيات التسويق","accent":"amber","topics":[{"id":"mkt_intro","heading":"1. مفهوم التسويق والحاجات والرغبات والطلب","summary":"التسويق عملية إدارية واجتماعية تهدف لفهم حاجات العملاء وخلق قيمة حقيقية لهم وبناء علاقات طويلة الأجل. الحاجة شعور بنقص أساسي، الرغبة شكل الحاجة حسب الثقافة والشخصية، والطلب رغبة مدعومة بالقدرة والاستعداد للشراء.","keyRule":"حاجة (نقص أساسي) ← رغبة (شكل ثقافي) ← طلب (رغبة + قدرة واستعداد للشراء).","flashQ":"ما الفرق بين الرغبة والطلب في التسويق؟","flashA":"الرغبة مجرد تفضيل لمنتج يشبع حاجة، أما الطلب فهو رغبة مدعومة بالقدرة الشرائية والاستعداد للدفع."},{"id":"stp","heading":"2. التجزئة والاستهداف والتموضع (STP)","summary":"تبدأ الاستراتيجية التسويقية بتجزئة السوق (Segmentation) إلى مجموعات متشابهة ديموغرافيًا أو جغرافيًا أو سلوكيًا أو نفسيًا، ثم استهداف (Targeting) أفضل شريحة مناسبة، وأخيرًا التموضع (Positioning) ببناء صورة ذهنية مميزة في عقل العميل.","keyRule":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P).","flashQ":"ماذا يعني التموضع (Positioning) في التسويق؟","flashA":"احتلال مكانة واضحة ومميزة للمنتج أو العلامة في ذهن العميل مقارنة بالمنافسين."},{"id":"consumer","heading":"3. سلوك المستهلك ومراحل قرار الشراء","summary":"يمر المستهلك بخمس مراحل عند الشراء: إدراك الحاجة، البحث عن المعلومات، تقييم البدائل، قرار الشراء، ثم سلوك ما بعد الشراء (الرضا أو التنافر). يتأثر القرار بعوامل ثقافية واجتماعية وشخصية ونفسية.","keyRule":"إدراك الحاجة ← بحث ← تقييم البدائل ← قرار الشراء ← تقييم ما بعد الشراء.","flashQ":"ما أهم نتيجة لمرحلة ما بعد الشراء في التسويق؟","flashA":"رضا العميل يؤدي للتكرار والتوصية بالعلامة، بينما عدم الرضا يسبب مرتجعات وسمعة سلبية."},{"id":"product","heading":"4. المنتج ودورة حياته (PLC)","summary":"يشمل قرار المنتج الجودة والتصميم والتغليف والعلامة التجارية وخدمات الضمان. تمر المنتجات عادة بأربع مراحل في دورة حياتها: التقديم، النمو، النضج، والتراجع، ولكل مرحلة استراتيجية سعر وترويج مختلفة.","keyRule":"مراحل دورة الحياة: تقديم ← نمو ← نضج ← تراجع.","flashQ":"في أي مرحلة من دورة حياة المنتج تشتد المنافسة ويصل البيع لذروته؟","flashA":"في مرحلة النضج، حيث تبطؤ المبيعات وتشتد المنافسة السعرية والترويجية."},{"id":"pricing","heading":"5. استراتيجيات التسعير","summary":"يعتمد التسعير على التكلفة والقيمة المدركة والمنافسة. عند طرح منتج جديد يمكن استخدام التسعير بالقشط (سعر مرتفع أولًا ثم يقل) أو الاختراق (سعر منخفض لكسب حصة سوقية سريعة). كما توجد طرق مثل التسعير النفسي والباقات والخصومات.","keyRule":"قشط السوق = سعر مرتفع لابتكار مميز | اختراق السوق = سعر منخفض لاكتساب حصة بسرعة.","flashQ":"متى يُفضّل تسعير اختراق السوق؟","flashA":"عندما يكون السوق حساسًا للسعر وترغب الشركة في جذب عدد كبير من العملاء بسرعة ومنع دخول منافسين."},{"id":"place","heading":"6. قنوات التوزيع (Place)","summary":"تتيح قنوات التوزيع وصول المنتج للمستهلك في المكان والوقت المناسبين، وقد تكون مباشرة (من المنتج للعميل) أو غير مباشرة عبر الوسطاء (تاجر جملة وتجزئة). وتشمل كثافة التوزيع: المكثف والانتقائي والحصري.","keyRule":"مكثف = سلع يومية بكل مكان | انتقائي = منافذ مختارة | حصري = وكيل وحيد في المنطقة.","flashQ":"أي نمط توزيع يناسب السلع الفاخرة ذات السعر المرتفع؟","flashA":"التوزيع الحصري، للحفاظ على صورة العلامة ومستوى الخدمة في منافذ محدودة للغاية."},{"id":"promotion","heading":"7. المزيج الترويجي (Promotion)","summary":"يشمل الإعلان (غير شخصي ومدفوع)، البيع الشخصي (تفاعل مباشر مع العميل)، تنشيط المبيعات (خصومات ومسابقات قصيرة المدى)، العلاقات العامة (بناء صورة ذهنية موثوقة)، والتسويق المباشر والرقمي.","keyRule":"إعلان = وعي واسع | بيع شخصي = إقناع وتفاعل | تنشيط مبيعات = شراء فوري | علاقات عامة = ثقة وصورة ذهنية.","flashQ":"ما الفرق بين الإعلان وتنشيط المبيعات؟","flashA":"الإعلان يبني الوعي والصورة على المدى الأطول؛ تنشيط المبيعات يحفز الشراء الفوري بخصومات وعروض مؤقتة."},{"id":"digital_research","heading":"8. بحوث التسويق والتسويق الرقمي","summary":"بحوث التسويق تجمع وتحلل بيانات العملاء والسوق لتقليل المخاطر قبل القرار، وتشمل بيانات أولية (استبيانات ومقابلات) وثانوية (تقارير وسجلات جاهزة). يركز التسويق الرقمي على المحتوى ومحركات البحث ومنصات التواصل وقياس الأداء بمؤشرات واضحة.","keyRule":"بيانات أولية = تُجمع لأول مرة للغرض الحالي | ثانوية = جاهزة ومتاحة مسبقًا.","flashQ":"ما الفرق بين البيانات الأولية والثانوية في بحوث التسويق؟","flashA":"الأولية تُجمع خصيصًا للبحث الحالي مثل الاستبيانات؛ الثانوية موجودة مسبقًا مثل تقارير المبيعات والإحصاءات."}],"mcq":[{"id":"marketing-mcq-1","courseId":"marketing","topicId":"mkt_intro","level":"أساسي","prompt":"ما الفرق الأدق بين الحاجة والرغبة في التسويق؟","choices":["الحاجة هي السعر، والرغبة هي الترويج","لا يوجد فرق بينهما في التسويق","الرغبة لا تتأثر بالثقافة أبدًا","الحاجة شعور بنقص أساسي، والرغبة شكلها وفق الثقافة والشخصية"],"correctIndex":3,"explanation":"الحاجة فطرية أو أساسية مثل الطعام، بينما الرغبة تتحدد بثقافة الفرد وتفضيله.","ruleHint":"حاجة (نقص أساسي) ← رغبة (شكل ثقافي) ← طلب (رغبة + قدرة واستعداد للشراء)."},{"id":"marketing-mcq-2","courseId":"marketing","topicId":"mkt_intro","level":"أساسي","prompt":"متى تتحول الرغبة إلى طلب تسويقي؟","choices":["عند خفض جودة المنتج","عند زيادة عدد الإعلانات فقط","عندما تقترن بالقدرة والاستعداد للشراء","بمجرد مشاهدة المنتج على الإنترنت"],"correctIndex":2,"explanation":"الطلب يتطلب رغبة + قدرة مالية + استعداد فعلي للدفع.","ruleHint":"حاجة (نقص أساسي) ← رغبة (شكل ثقافي) ← طلب (رغبة + قدرة واستعداد للشراء)."},{"id":"marketing-mcq-3","courseId":"marketing","topicId":"mkt_intro","level":"متوسط","prompt":"ما التركيز الرئيسي للتسويق الحديث؟","choices":["الاكتفاء بزيادة حجم المصنع","فهم حاجات العميل وبناء قيمة وعلاقة طويلة الأجل","رفع الأسعار دون تحسين القيمة","تصريف الإنتاج الموجود بأي وسيلة دون دراسة العميل"],"correctIndex":1,"explanation":"التسويق الحديث يبدأ من العميل ويستهدف رضاه وولاءه.","ruleHint":"حاجة (نقص أساسي) ← رغبة (شكل ثقافي) ← طلب (رغبة + قدرة واستعداد للشراء)."},{"id":"marketing-mcq-4","courseId":"marketing","topicId":"mkt_intro","level":"تحدي","prompt":"الخطأ الذي تقع فيه شركة تركّز على منتجها وتنسى حاجة السوق المتطورة يُسمى:","choices":["قصر النظر التسويقي","القيمة المضافة","التموضع الذهني","التوزيع المكثف"],"correctIndex":0,"explanation":"قصر النظر التسويقي يحدث عندما تنشغل الشركة بالمنتج وتهمل الحاجة الحقيقية للعميل.","ruleHint":"حاجة (نقص أساسي) ← رغبة (شكل ثقافي) ← طلب (رغبة + قدرة واستعداد للشراء)."},{"id":"marketing-mcq-5","courseId":"marketing","topicId":"stp","level":"أساسي","prompt":"ما الترتيب الصحيح لخطوات نموذج STP؟","choices":["تجزئة السوق، الاستهداف، التموضع","التوزيع، الاستهداف، التجزئة","البيع، الاستهداف، الإنتاج","التموضع، التسعير، الترويج"],"correctIndex":0,"explanation":"يبدأ بتقسيم السوق إلى شرائح ثم اختيار الشريحة المناسبة ثم بناء الصورة الذهنية.","ruleHint":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P)."},{"id":"marketing-mcq-6","courseId":"marketing","topicId":"stp","level":"أساسي","prompt":"تقسيم العملاء حسب العمر والدخل والجنس يُعد تجزئة:","choices":["سلوكية","ديموغرافية","نفسية","جغرافية"],"correctIndex":1,"explanation":"الخصائص السكانية مثل العمر والدخل والتعليم تندرج تحت التجزئة الديموغرافية.","ruleHint":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P)."},{"id":"marketing-mcq-7","courseId":"marketing","topicId":"stp","level":"متوسط","prompt":"تقسيم السوق حسب أسلوب الحياة والقيم والشخصية يُعد تجزئة:","choices":["ديموغرافية","جغرافية","نفسية (سيكوغرافية)","إنتاجية"],"correctIndex":2,"explanation":"التجزئة النفسية تعتمد على نمط الحياة والقيم والاهتمامات.","ruleHint":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P)."},{"id":"marketing-mcq-8","courseId":"marketing","topicId":"stp","level":"متوسط","prompt":"المقصود بالتموضع (Positioning) هو:","choices":["تحديد عنوان المصنع","زيادة عدد وسطاء التوزيع","وضع البضاعة في أعلى رف بالمخزن","ترسيخ صورة ومكانة مميزة للمنتج في ذهن العميل مقارنة بالمنافسين"],"correctIndex":3,"explanation":"التموضع قرار استراتيجي يحدد كيف يراك العميل مقارنة بالبدائل.","ruleHint":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P)."},{"id":"marketing-mcq-9","courseId":"marketing","topicId":"stp","level":"تحدي","prompt":"متجر يقسّم زبائنه إلى «معتادين على الشراء الأسبوعي» و«باحثين عن الخصومات فقط»؛ هذا يعتمد على التجزئة:","choices":["العمرية فقط","الجغرافية","السلوكية","الديموغرافية"],"correctIndex":2,"explanation":"الاستجابة للعروض وتكرار الشراء من معايير التجزئة السلوكية.","ruleHint":"ترتيب STP: تجزئة (S) ← استهداف (T) ← تموضع ذهني (P)."},{"id":"marketing-mcq-10","courseId":"marketing","topicId":"consumer","level":"أساسي","prompt":"ما المرحلة الأولى في عملية اتخاذ قرار الشراء؟","choices":["تقييم البدائل","إدراك الحاجة أو المشكلة","سلوك ما بعد الشراء","قرار الشراء الفوري"],"correctIndex":1,"explanation":"تبدأ الرحلة عندما يشعر العميل بفرق بين حالته الحالية والحالة المرغوبة.","ruleHint":"إدراك الحاجة ← بحث ← تقييم البدائل ← قرار الشراء ← تقييم ما بعد الشراء."},{"id":"marketing-mcq-11","courseId":"marketing","topicId":"consumer","level":"متوسط","prompt":"مشاعر الشك أو القلق التي قد تراود المشتري بعد شراء منتج باهظ الثمن تُسمى:","choices":["تنافر ما بعد الشراء","تجزئة السوق","قشط السوق","التوزيع الانتقائي"],"correctIndex":0,"explanation":"تقليل هذا التنافر يتطلب ضمانًا واضحًا وخدمة ما بعد البيع.","ruleHint":"إدراك الحاجة ← بحث ← تقييم البدائل ← قرار الشراء ← تقييم ما بعد الشراء."},{"id":"marketing-mcq-12","courseId":"marketing","topicId":"consumer","level":"متوسط","prompt":"تأثير العائلة والأصدقاء والمجموعات المرجعية على قرار الشراء يُعد عاملًا:","choices":["ثقافيًا فقط","محاسبيًا","جغرافيًا","اجتماعيًا"],"correctIndex":3,"explanation":"المجموعات المرجعية والأسرة والأدوار الاجتماعية تندرج ضمن العوامل الاجتماعية.","ruleHint":"إدراك الحاجة ← بحث ← تقييم البدائل ← قرار الشراء ← تقييم ما بعد الشراء."},{"id":"marketing-mcq-13","courseId":"marketing","topicId":"consumer","level":"أساسي","prompt":"أي خطوة تأتي مباشرة قبل قرار الشراء النهائي؟","choices":["إنتاج العبوة","إدراك الحاجة","توزيع الأرباح","تقييم البدائل"],"correctIndex":3,"explanation":"يقارن العميل الخيارات المتاحة من حيث السعر والجودة والمزايا قبل القرار.","ruleHint":"إدراك الحاجة ← بحث ← تقييم البدائل ← قرار الشراء ← تقييم ما بعد الشراء."},{"id":"marketing-mcq-14","courseId":"marketing","topicId":"product","level":"أساسي","prompt":"المزيج التسويقي التقليدي (4Ps) يتكون من:","choices":["العملاء، الموردين، المنافسين، الحكومة","المنتج، السعر، التوزيع، الترويج","الإنتاج، المحاسبة، التمويل، المخازن","الجودة، التخطيط، الرقابة، التوظيف"],"correctIndex":1,"explanation":"العناصر الأربعة هي: Product, Price, Place, Promotion.","ruleHint":"مراحل دورة الحياة: تقديم ← نمو ← نضج ← تراجع."},{"id":"marketing-mcq-15","courseId":"marketing","topicId":"product","level":"متوسط","prompt":"في أي مرحلة من دورة حياة المنتج تكون المبيعات منخفضة وتكاليف الترويج للتعريف عالية؟","choices":["التقديم","التراجع","الاستقرار الكامل","النضج"],"correctIndex":0,"explanation":"مرحلة التقديم تركز على بناء الوعي بالمنتج الجديد في السوق.","ruleHint":"مراحل دورة الحياة: تقديم ← نمو ← نضج ← تراجع."},{"id":"marketing-mcq-16","courseId":"marketing","topicId":"product","level":"متوسط","prompt":"في مرحلة النضج من دورة حياة المنتج، ما السمة الأبرز؟","choices":["انسحاب كل الشركات فورًا","عدم معرفة السوق بالمنتج","وصول المبيعات لذروتها واشتداد المنافسة","انعدام المنافسين تمامًا"],"correctIndex":2,"explanation":"في النضج يتباطأ نمو المبيعات وتحاول الشركات التميز للحفاظ على حصتها.","ruleHint":"مراحل دورة الحياة: تقديم ← نمو ← نضج ← تراجع."},{"id":"marketing-mcq-17","courseId":"marketing","topicId":"product","level":"أساسي","prompt":"ما الدور الأساسي للتغليف (Packaging) في التسويق؟","choices":["زيادة التكلفة بلا فائدة","حماية المنتج وجذب الانتباه وتقديم معلومات مهمة للعميل","إخفاء هوية العلامة التجارية","منع العميل من المقارنة"],"correctIndex":1,"explanation":"التغليف وظيفي (حماية) وتسويقي (جذب وتمييز ونقل معلومات).","ruleHint":"مراحل دورة الحياة: تقديم ← نمو ← نضج ← تراجع."},{"id":"marketing-mcq-18","courseId":"marketing","topicId":"pricing","level":"أساسي","prompt":"طرح هاتف ذكي جديد بسعر مرتفع جدًا في البداية لجذب المتحمسين للتقنية ثم خفضه لاحقًا يُسمى:","choices":["تسعير اختراق السوق","التسعير الجغرافي","تسعير قشط السوق","التسعير بالخسارة"],"correctIndex":2,"explanation":"قشط السوق يحقق هامش ربح مرتفع من الشريحة الأقل حساسية للسعر أولًا.","ruleHint":"قشط السوق = سعر مرتفع لابتكار مميز | اختراق السوق = سعر منخفض لاكتساب حصة بسرعة."},{"id":"marketing-mcq-19","courseId":"marketing","topicId":"pricing","level":"متوسط","prompt":"طرح خدمة اشتراك بسعر منخفض جدًا في البداية لاكتساب أكبر حصة سوقية بسرعة يُسمى:","choices":["تسعير القشط","البيع الشخصي","التسعير النفسي فقط","تسعير اختراق السوق"],"correctIndex":3,"explanation":"الاختراق مناسب للسوق الحساس للسعر لردع المنافسين وبناء قاعدة مستخدمين.","ruleHint":"قشط السوق = سعر مرتفع لابتكار مميز | اختراق السوق = سعر منخفض لاكتساب حصة بسرعة."},{"id":"marketing-mcq-20","courseId":"marketing","topicId":"pricing","level":"أساسي","prompt":"عرض منتج بسعر 99 بدلًا من 100 يُعد مثالًا على:","choices":["التسعير النفسي","التسعير بالقشط","العلاقات العامة","التوزيع المكثف"],"correctIndex":0,"explanation":"يعتمد التسعير النفسي على إدراك المستهلك للسعر بصورة أكثر جاذبية.","ruleHint":"قشط السوق = سعر مرتفع لابتكار مميز | اختراق السوق = سعر منخفض لاكتساب حصة بسرعة."},{"id":"marketing-mcq-21","courseId":"marketing","topicId":"pricing","level":"تحدي","prompt":"أي عامل يجب أن يضعه المسوّق حدًا أدنى للسعر لا ينزل عنه غالبًا؟","choices":["تكلفة إنتاج وتسويق الوحدة","عدد المتابعين","رأي المنافس فقط","لون الشعار"],"correctIndex":0,"explanation":"التكلفة تحدد الأرضية، بينما القيمة المدركة لدى العميل تحدد سقف السعر.","ruleHint":"قشط السوق = سعر مرتفع لابتكار مميز | اختراق السوق = سعر منخفض لاكتساب حصة بسرعة."},{"id":"marketing-mcq-22","courseId":"marketing","topicId":"place","level":"أساسي","prompt":"أي استراتيجية توزيع تناسب سلع الاستهلاك اليومي مثل المياه والمناديل؟","choices":["التوزيع الحصري","البيع الشخصي فقط","التوزيع المكثف","القشط السعري"],"correctIndex":2,"explanation":"السلع اليومية تحتاج توافرًا في أكبر عدد ممكن من المنافذ.","ruleHint":"مكثف = سلع يومية بكل مكان | انتقائي = منافذ مختارة | حصري = وكيل وحيد في المنطقة."},{"id":"marketing-mcq-23","courseId":"marketing","topicId":"place","level":"متوسط","prompt":"اختيار عدد محدود ومُختار من الوكلاء لبيع أجهزة إلكترونية متخصصة يُسمى:","choices":["التوزيع المكثف","الإعلان التلفزيوني","البيع المباشر فقط","التوزيع الانتقائي"],"correctIndex":3,"explanation":"الانتقائي يوازن بين التغطية السوقية وضبط صورة العلامة وجودة العرض.","ruleHint":"مكثف = سلع يومية بكل مكان | انتقائي = منافذ مختارة | حصري = وكيل وحيد في المنطقة."},{"id":"marketing-mcq-24","courseId":"marketing","topicId":"place","level":"أساسي","prompt":"قناة التوزيع التي تبيع فيها الشركة مباشرة للمستهلك عبر موقعها الإلكتروني دون وسطاء هي قناة:","choices":["عشوائية","مباشرة","طويلة","غير مباشرة متعددة المستويات"],"correctIndex":1,"explanation":"غياب الوسطاء بين المنتج والمستهلك النهائي يجعل القناة مباشرة.","ruleHint":"مكثف = سلع يومية بكل مكان | انتقائي = منافذ مختارة | حصري = وكيل وحيد في المنطقة."},{"id":"marketing-mcq-25","courseId":"marketing","topicId":"promotion","level":"أساسي","prompt":"ما الأداة الترويجية الأنسب للتفاوض والإقناع المباشر في صفقات الشركات (B2B)؟","choices":["البيع الشخصي","تغيير التغليف","الإعلانات العشوائية فقط","المسابقات اليومية"],"correctIndex":0,"explanation":"البيع الشخصي يوفر تواصلًا تفاعليًا يجيب عن استفسارات العميل ويخصّص العرض.","ruleHint":"إعلان = وعي واسع | بيع شخصي = إقناع وتفاعل | تنشيط مبيعات = شراء فوري | علاقات عامة = ثقة وصورة ذهنية."},{"id":"marketing-mcq-26","courseId":"marketing","topicId":"promotion","level":"متوسط","prompt":"إطلاق خصم لمدة 48 ساعة لتحفيز الشراء الفوري يدخل ضمن:","choices":["التجزئة الديموغرافية","العلاقات العامة","بحوث التسويق","تنشيط المبيعات"],"correctIndex":3,"explanation":"تنشيط المبيعات يقدم حوافز قصيرة المدى تسرّع قرار الشراء.","ruleHint":"إعلان = وعي واسع | بيع شخصي = إقناع وتفاعل | تنشيط مبيعات = شراء فوري | علاقات عامة = ثقة وصورة ذهنية."},{"id":"marketing-mcq-27","courseId":"marketing","topicId":"promotion","level":"متوسط","prompt":"تنظيم مبادرة مجتمعية ونشر أخبار إيجابية عن الشركة لبناء ثقة الجمهور يُعد:","choices":["بيع شخصي","علاقات عامة","تسعير اختراق","توزيع مكثف"],"correctIndex":1,"explanation":"العلاقات العامة تعزز الصورة الذهنية والمصداقية دون شراء مساحة إعلانية مباشرة.","ruleHint":"إعلان = وعي واسع | بيع شخصي = إقناع وتفاعل | تنشيط مبيعات = شراء فوري | علاقات عامة = ثقة وصورة ذهنية."},{"id":"marketing-mcq-28","courseId":"marketing","topicId":"promotion","level":"أساسي","prompt":"أي وصف ينطبق على الإعلان مقارنة بالعلاقات العامة؟","choices":["مفاوضة سعرية فردية","محتوى مجاني غير قابل للتحكم في صياغته","اتصال غير شخصي مدفوع الأجر من معلن معروف","تواصل وجهًا لوجه مع كل عميل"],"correctIndex":2,"explanation":"الإعلان مدفوع وتتحكم الشركة في رسالته وتوقيته.","ruleHint":"إعلان = وعي واسع | بيع شخصي = إقناع وتفاعل | تنشيط مبيعات = شراء فوري | علاقات عامة = ثقة وصورة ذهنية."},{"id":"marketing-mcq-29","courseId":"marketing","topicId":"digital_research","level":"أساسي","prompt":"استبيان تصممه الشركة وتجمعه بنفسها لقياس رضا العملاء الجدد يُعد بيانات:","choices":["ثانوية","غير مفيدة","مخزنية","أولية"],"correctIndex":3,"explanation":"البيانات الأولية تُجمع خصيصًا ولأول مرة لخدمة مشكلة البحث الحالية.","ruleHint":"بيانات أولية = تُجمع لأول مرة للغرض الحالي | ثانوية = جاهزة ومتاحة مسبقًا."},{"id":"marketing-mcq-30","courseId":"marketing","topicId":"digital_research","level":"متوسط","prompt":"الاعتماد على تقارير حكومية منشورة مسبقًا عن حجم السوق يُعد بيانات:","choices":["ثانوية","أولية","شخصية فقط","ميدانية"],"correctIndex":0,"explanation":"البيانات الثانوية جاهزة ومتاحة قبل بدء البحث الحالي وتوفر الوقت والتكلفة.","ruleHint":"بيانات أولية = تُجمع لأول مرة للغرض الحالي | ثانوية = جاهزة ومتاحة مسبقًا."},{"id":"marketing-mcq-31","courseId":"marketing","topicId":"digital_research","level":"متوسط","prompt":"في التسويق الرقمي، نسبة النقر إلى الظهور (CTR) تقيس:","choices":["ربحية المصنع السنوية","نسبة من نقروا على الإعلان مقارنة بعدد مرات ظهوره","تكلفة النقل للوحدة","عدد الموظفين في المبيعات"],"correctIndex":1,"explanation":"CTR = (عدد النقرات ÷ عدد مرات الظهور) × 100 وتقيس جاذبية الإعلان.","ruleHint":"بيانات أولية = تُجمع لأول مرة للغرض الحالي | ثانوية = جاهزة ومتاحة مسبقًا."},{"id":"marketing-mcq-32","courseId":"marketing","topicId":"digital_research","level":"تحدي","prompt":"إذا كان هدف الحملة زيادة المبيعات الفعلية وليس مجرد الانتشار، فأي مؤشر أدق للتقييم؟","choices":["عدد ألوان التصميم","طول نص المنشور","معدل التحويل والعائد على الإنفاق الإعلاني","عدد الإعجابات فقط"],"correctIndex":2,"explanation":"نجاح الحملة يُقاس بمؤشر يتطابق مباشرة مع الهدف التجاري للحملة.","ruleHint":"بيانات أولية = تُجمع لأول مرة للغرض الحالي | ثانوية = جاهزة ومتاحة مسبقًا."}],"essays":[{"id":"marketing-essay-1","courseId":"marketing","topicId":"mkt_intro","prompt":"فرّق بين الحاجة والرغبة والطلب مع مثال لكل منها.","modelAnswer":"الحاجة شعور بنقص أساسي مثل الحاجة للطعام. الرغبة هي شكل الحاجة وفق الثقافة والذوق مثل الرغبة في وجبة معينة. الطلب هو رغبة مدعومة بالقدرة والاستعداد للشراء في الوقت الحالي.","rubric":["تعريف الحاجة مع مثال","تعريف الرغبة مع مثال","تعريف الطلب والقدرة الشرائية"],"keywords":[["الحاجة"],["الرغبة","رغبة"],["الطلب","والقدرة","الشرائية"]]},{"id":"marketing-essay-2","courseId":"marketing","topicId":"stp","prompt":"اشرح خطوات استراتيجية STP في التسويق.","modelAnswer":"تبدأ بتجزئة السوق إلى شرائح متجانسة (ديموغرافية أو جغرافية أو نفسية أو سلوكية)، ثم الاستهداف باختيار أنسب شريحة للمنشأة، ثم التموضع لبناء صورة ذهنية واضحة ومميزة في عقل العميل.","rubric":["التجزئة وأسسها","الاستهداف","التموضع الذهني"],"keywords":[["التجزئة","وأسسها","بتجزئة"],["الاستهداف"],["التموضع","الذهني","ذهنية"]]},{"id":"marketing-essay-3","courseId":"marketing","topicId":"consumer","prompt":"اذكر مراحل قرار الشراء لدى المستهلك ووضح أهمية مرحلة ما بعد الشراء.","modelAnswer":"المراحل هي: إدراك الحاجة، البحث عن المعلومات، تقييم البدائل، قرار الشراء، وسلوك ما بعد الشراء. وتكتسب الأخيرة أهمية كبيرة لأن رضا العميل يحقق ولاء وتكرار شراء وتوصية إيجابية.","rubric":["تعداد المراحل الخمس","الترتيب المنطقي","أهمية الرضا وما بعد الشراء"],"keywords":[["تعداد","المراحل","الخمس"],["الترتيب","المنطقي"],["أهمية","الرضا","وما","بعد","الشراء","المعلومات","رضا","شراء"]]},{"id":"marketing-essay-4","courseId":"marketing","topicId":"product","prompt":"اشرح مراحل دورة حياة المنتج وأبرز سمة لكل مرحلة.","modelAnswer":"التقديم: مبيعات بطيئة وترويج تعريفي مكثف. النمو: تسارع المبيعات ودخول منافسين. النضج: ذروة المبيعات واشتداد المنافسة. التراجع: انخفاض الطلب والمبيعات والحاجة لقرار تطوير أو خروج.","rubric":["ذكر المراحل الأربع","سمة التقديم والنمو","سمة النضج والتراجع"],"keywords":[["المراحل","الأربع"],["سمة","التقديم","والنمو","النمو"],["سمة","النضج","والتراجع","التراجع"]]},{"id":"marketing-essay-5","courseId":"marketing","topicId":"pricing","prompt":"قارن بين استراتيجيتي قشط السوق واختراق السوق عند إطلاق منتج جديد.","modelAnswer":"قشط السوق يبدأ بسعر مرتفع لتحقيق ربحية عالية من الشريحة المتحمسة لمنتج مبتكر قبل خفض السعر تدريجيًا. اختراق السوق يبدأ بسعر منخفض لاكتساب حصة سوقية كبيرة بسرعة وصد المنافسين في سوق حساس للسعر.","rubric":["تعريف قشط السوق ومتى يناسب","تعريف اختراق السوق ومتى يناسب","المقارنة الواضحة بينهما"],"keywords":[["قشط","السوق","ومتى","يناسب","سوقية","سوق"],["اختراق","السوق","ومتى","يناسب","سوقية","سوق"],["المقارنة","الواضحة","بينهما"]]},{"id":"marketing-essay-6","courseId":"marketing","topicId":"place","prompt":"ميّز بين التوزيع المكثف والانتقائي والحصري مع مثال مناسب لكل نوع.","modelAnswer":"المكثف يتيح المنتج في أكبر عدد ممكن من المنافذ مثل المياه والسلع اليومية. الانتقائي يختار منافذ محددة مثل الأجهزة الإلكترونية. الحصري يقتصر على وكيل واحد أو عدد قليل جدًا مثل السيارات الفاخرة.","rubric":["التوزيع المكثف ومثاله","التوزيع الانتقائي ومثاله","التوزيع الحصري ومثاله"],"keywords":[["التوزيع","المكثف","ومثاله"],["التوزيع","الانتقائي","ومثاله"],["التوزيع","الحصري","ومثاله"]]},{"id":"marketing-essay-7","courseId":"marketing","topicId":"promotion","prompt":"اذكر عناصر المزيج الترويجي وميّز بين الإعلان وتنشيط المبيعات.","modelAnswer":"يشمل الإعلان، البيع الشخصي، تنشيط المبيعات، العلاقات العامة، والتسويق المباشر/الرقمي. الإعلان مدفوع وغير شخصي لبناء الوعي والصورة، بينما تنشيط المبيعات حوافز قصيرة الأجل لتحفيز الشراء الفوري.","rubric":["ذكر أربع أدوات ترويجية","تعريف الإعلان","الفرق عن تنشيط المبيعات"],"keywords":[["أدوات","ترويجية"],["الإعلان"],["الفرق","تنشيط","المبيعات","البيع"]]},{"id":"marketing-essay-8","courseId":"marketing","topicId":"digital_research","prompt":"قارن بين البيانات الأولية والثانوية في بحوث التسويق.","modelAnswer":"البيانات الأولية تُجمع لأول مرة خصيصًا لحل المشكلة البحثية الحالية مثل الاستبيانات والمقابلات، وهي أدق لكنها أعلى تكلفة ووقتًا. الثانوية جاهزة ومتاحة مسبقًا مثل التقارير وسجلات المبيعات وهي أسرع وأقل تكلفة.","rubric":["تعريف الأولية ومثالها","تعريف الثانوية ومثالها","المقارنة في الوقت والتكلفة"],"keywords":[["الأولية","ومثالها"],["الثانوية","ومثالها"],["المقارنة","الوقت","والتكلفة","تكلفة","ووقتًا"]]}],"cases":[{"id":"marketing-case-1","courseId":"marketing","topicId":"pricing","title":"إطلاق سماعات لاسلكية","scenario":"شركة تطرح سماعات بمواصفات مبتكرة غير موجودة لدى المنافسين وتستهدف فئة دخل مرتفع. ما استراتيجية التسعير الأنسب ولماذا؟","modelKey":"الأنسب هو تسعير قشط السوق (سعر مرتفع مبدئيًا) لأن المنتج مبتكر والفئة المستهدفة أقل حساسية للسعر؛ ما يسمح باسترداد تكاليف التطوير وبناء صورة جودة قبل خفض السعر لاحقًا.","rubric":["اختيار قشط السوق","مبرر الابتكار وحساسية السعر","خطة الخفض التدريجي"],"keywords":[["اختيار","قشط","السوق"],["مبرر","الابتكار","وحساسية","السعر","سعر","حساسية","للسعر"],["خطة","الخفض","التدريجي","خفض"]]},{"id":"marketing-case-2","courseId":"marketing","topicId":"stp","title":"مقهى جديد قرب الجامعة","scenario":"يريد رائد أعمال فتح مقهى قرب الحرم الجامعي. حدّد الشريحة المستهدفة والتموضع المقترح وميزة تنافسية.","modelKey":"الشريحة: طلاب الجامعة والباحثون عن مكان هادئ للمذاكرة. التموضع: مقهى دراسي بسعر مناسب وخدمة سريعة وإنترنت مستقر. الميزة: مقاعد مريحة ومقابس كهرباء وباقات قهوة طلابية.","rubric":["تحديد الشريحة المستهدفة","صياغة التموضع الذهني","تقديم ميزة تنافسية واضحة"],"keywords":[["تحديد","الشريحة","المستهدفة"],["صياغة","التموضع","الذهني"],["تقديم","ميزة","تنافسية","واضحة","الميزة"]]},{"id":"marketing-case-3","courseId":"marketing","topicId":"promotion","title":"تراجع مبيعات متجر إلكتروني","scenario":"متجر ملابس يحصل على زيارات عالية لكن المبيعات منخفضة، وكثير من العملاء يتركون سلة التسوق. اقترح حلين تسويقيين.","modelKey":"تحليل سبب ترك السلة (رسوم الشحن أو تعقيد الدفع)، تقديم عرض تنشيط مبيعات مؤقت أو شحن مجاني فوق حد معين، وإعادة استهداف الزوار برسائل تذكير وتقييمات عملاء لتعزيز الثقة.","rubric":["تحليل سبب ترك السلة","عرض تنشيط مبيعات أو شحن","تعزيز الثقة وإعادة الاستهداف"],"keywords":[["تحليل","ترك","السلة"],["عرض","تنشيط","مبيعات","شحن","الشحن"],["تعزيز","الثقة","وإعادة","الاستهداف","استهداف","لتعزيز"]]},{"id":"marketing-case-4","courseId":"marketing","topicId":"place","title":"توزيع منتج غذائي يومي","scenario":"مصنع أنتج بسكويت اقتصاديًا بسعر مناسب للجميع. ما قناة التوزيع ونمط الكثافة المناسبان؟","modelKey":"قناة غير مباشرة عبر تجار الجملة والتجزئة للوصول السريع، مع نمط توزيع مكثف ليتوفر المنتج في البقالات والسوبرماركت لأن السلعة يومية وقرار شرائها متكرر.","rubric":["اختيار التوزيع المكثف","استخدام وسطاء الجملة والتجزئة","ربطه بطبيعة السلعة اليومية"],"keywords":[["اختيار","التوزيع","المكثف","توزيع","مكثف"],["استخدام","وسطاء","الجملة","والتجزئة"],["بطبيعة","السلعة","اليومية","يومية"]]}]},{"id":"logistics","title":"اللوجستيات وسلاسل التوريد","subtitle":"سلسلة التوريد، الشراء والموردون، المخازن، النقل، التقنية، المخاطر وSCOR","sources":"مراجعه لوجيستيات .pdf · لوجيستيات (1).pdf","accent":"sky","topics":[{"id":"scm","heading":"1. سلسلة التوريد واللوجستيات","summary":"سلسلة التوريد شبكة من منشآت وأنشطة تبدأ من الموردين وتنتهي بالمستهلك، وتدير تدفقات المواد والمعلومات والأموال. اللوجستيات تنظم حركة المواد والمنتجات وتخزينها وخدمتها لتحقيق المنتج الصحيح، بالكمية والجودة والوقت والمكان المناسبين، وبتكلفة مناسبة.","keyRule":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية.","flashQ":"ما الفرق الجوهري بين سلسلة التوريد واللوجستيات؟","flashA":"سلسلة التوريد شبكة شاملة من المورد حتى العميل؛ اللوجستيات تنظم حركة المواد وتخزينها وخدمة تدفقها داخل هذه الشبكة."},{"id":"value","heading":"2. القيمة والأهداف التشغيلية","summary":"تضيف الأنشطة قيمة شكلية من الإنتاج، ومكانية بالنقل، وزمنية بالتخزين، وحيازية بإتاحة المنتج للعميل. من الأهداف التشغيلية تقليل المخزون والأخطاء والأوراق والتلف والتأخير، مع عدم التضحية بخدمة العميل.","keyRule":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل.","flashQ":"أي نوع قيمة يضيفه التخزين مقارنة بالنقل؟","flashA":"التخزين يضيف قيمة زمنية، بينما النقل يضيف قيمة مكانية."},{"id":"proc","heading":"3. الشراء والموردون","summary":"دورة الشراء تبدأ بتحديد الاحتياج والمواصفات، ثم طلب الشراء، والبحث عن الموردين وتقييمهم، وإصدار أمر التوريد، والاستلام والفحص، ومراجعة الفاتورة والسجل. الاختيار يوازن الجودة والسعر والكمية والالتزام والقدرة والتوقيت؛ أقل سعر وحده لا يكفي.","keyRule":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر.","flashQ":"اذكر خطوات دورة الشراء بالترتيب.","flashA":"تحديد الاحتياج ← طلب شراء ← تقييم موردين ← أمر توريد ← استلام وفحص ← مراجعة الفاتورة والسجل."},{"id":"warehouse","heading":"4. المخازن والمخزون","summary":"المخزن يدعم تلبية الطلب، واستمرارية الإنتاج، والحماية من الفقد، والاستفادة من دورات الشراء. أعماله تشمل الاستلام والفحص والترميز والتخزين والصرف والجرد والتخلص من الراكد. الجرد قد يكون فعليًا أو دوريًا أو مستمرًا، وتُعالج فروق العجز والزيادة.","keyRule":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية.","flashQ":"ما الإجراء الأول عند ظهور عجز في الجرد؟","flashA":"التحقق من المستندات وحركات الاستلام والصرف وأسباب الفقد وتوثيقها قبل أي تسوية."},{"id":"transport","heading":"5. النقل والتوزيع","summary":"النقل يربط الإنتاج بالمخزن والعميل. اختيار الوسيلة يوازن التكلفة والسرعة والاعتمادية والطاقة والمسافة وطبيعة البضاعة. نظام التوزيع ينسق النقل والتخزين والطلبات والمعلومات وخدمة العملاء.","keyRule":"المفاضلة الأساسية: التكلفة الكلية مقابل السرعة والحفظ وموعد العميل.","flashQ":"متى يضر دمج الشحنات بالخدمة؟","flashA":"عندما يزيد زمن الانتظار أو يخل بموعد التسليم للعميل."},{"id":"tech","heading":"6. التقنية والقرار اللوجستي","summary":"GPS للتحديد والتتبع، وRFID للتعرف اللاسلكي، وWMS لإدارة المخزن، وERP لربط موارد المنشأة، وEDI لتبادل المستندات إلكترونيًا.","keyRule":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية.","flashQ":"ما الفرق بين WMS و EDI؟","flashA":"WMS يدير عمليات ومواقع المخزن، بينما EDI يتبادل المستندات التجارية إلكترونيًا بين الشركات."},{"id":"risk","heading":"7. المخاطر واللوجستيات العكسية والخضراء","summary":"تبدأ إدارة المخاطر بالتحديد والتقييم ثم الوقاية وخطة الاستجابة والمتابعة. اللوجستيات العكسية تدير المرتجعات والإصلاح وإعادة الاستخدام والتدوير. اللوجستيات الخضراء تخفض الانبعاثات والهدر والتعبئة والنقل غير الضروري.","keyRule":"المخاطر: تحديد → تقييم → استجابة → متابعة | العكسية = مرتجعات | الخضراء = بيئة وهدر.","flashQ":"ميّز بين اللوجستيات العكسية والخضراء.","flashA":"العكسية: استرجاع وإصلاح وتدوير المرتجعات. الخضراء: تقليل الانبعاثات والهدر والتعبئة."},{"id":"procurement_eval","heading":"8. تقييم الموردين والتكلفة الكلية","summary":"لا تكتف بسعر الوحدة: احسب أثر التأخير والنقل والعيوب والمخزون الاحتياطي على التكلفة والخدمة. وثّق أساس الاختيار وراجع أداء المورد بعد التعاقد.","keyRule":"التكلفة الكلية = سعر الوحدة + النقل + العيوب + أثر التأخير + المخزون الاحتياطي.","flashQ":"لماذا نستخدم التكلفة الكلية عند تقييم الموردين؟","flashA":"لأن المورد الأرخص قد يسبب تأخيرًا وعيوبًا تفوق وفر سعر الوحدة."},{"id":"warehouse_flow","heading":"9. دورة الاستلام والصرف والجرد","summary":"تبدأ الرقابة باستلام البضاعة ومطابقة الكمية والمواصفات والمستندات، ثم الترميز والتخزين وتسجيل الحركة. عند الصرف تُراجع الموافقة والكمية والجهة المستفيدة.","keyRule":"لا تخزين قبل المطابقة، ولا صرف بدون موافقة، ولا تسوية بدون تحقيق.","flashQ":"ما الخطوة الرقابية الأولى عند استلام شحنة؟","flashA":"مطابقة الكمية والمواصفات مع أمر الشراء والمستندات قبل التخزين."},{"id":"scor","heading":"10. إطار SCOR لسلسلة التوريد","summary":"رتّب أنشطة السلسلة وفق نموذج SCOR: التخطيط Plan، والتوريد Source، والتصنيع Make، والتسليم Deliver، والمرتجعات Return.","keyRule":"الترتيب القياسي: Plan → Source → Make → Deliver → Return.","flashQ":"كيف يساعد إطار SCOR في علاج تأخر الطلبات؟","flashA":"بتتبع الطلب عبر المراحل الخمس وتحديد المرحلة المسببة للتأخير بدقة."},{"id":"logistics_kpis","heading":"11. مؤشرات وموازنة الأداء اللوجستي","summary":"اربط المؤشر بهدف واضح: الالتزام بموعد التسليم، دقة الطلبات، زمن دورة الشراء، دقة المخزون، نسبة التلف والمرتجعات، وتكلفة النقل أو التخزين.","keyRule":"قياس متوازن: مؤشرات خدمة (دقة، التزام) + مؤشرات تكلفة (نقل، تخزين، تلف).","flashQ":"إذا سلّم المورد في الموعد لكن بكميات خاطئة، أي مؤشر نتابع؟","flashA":"مؤشر دقة الطلبات (نسبة الشحنات المطابقة للكمية والمواصفات)."}],"mcq":[{"id":"logistics-mcq-1","courseId":"logistics","topicId":"scm","level":"أساسي","prompt":"ما الوصف الأقرب لسلسلة التوريد؟","choices":["شبكة مترابطة من المورد حتى المستهلك تدير المواد والمعلومات والأموال","قسم النقل وحده","قائمة أسعار الموردين","أنشطة داخل المخزن فقط"],"correctIndex":0,"explanation":"تضم شبكة المنشآت والأنشطة والتدفقات من المصدر إلى العميل.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-2","courseId":"logistics","topicId":"scm","level":"أساسي","prompt":"أي عبارة تميز اللوجستيات داخل سلسلة التوريد؟","choices":["تقتصر على الإعلان","تحدد الأجور","تستبدل الإنتاج","تنظم الحركة والتخزين وخدمة تدفق المنتجات"],"correctIndex":3,"explanation":"اللوجستيات تركز على الحركة والتخزين والتدفقات وخدمة العميل.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-3","courseId":"logistics","topicId":"scm","level":"متوسط","prompt":"ما التدفقات الأساسية التي تنسقها سلسلة التوريد؟","choices":["المخزون والأرباح فقط","المنتج والسعر والترويج فقط","المواد والمعلومات والأموال","الأجور والضرائب فقط"],"correctIndex":2,"explanation":"تدير السلسلة تدفق المواد والبيانات والأموال بين أطرافها.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-4","courseId":"logistics","topicId":"scm","level":"متوسط","prompt":"الرسالة اللوجستية الفعالة تركز على:","choices":["تقليل عدد العملاء","المنتج المناسب والكمية والعميل والمكان والوقت والحالة والتكلفة المناسبة","أكبر مخزون ممكن","أقل سعر مهما كانت الجودة"],"correctIndex":1,"explanation":"هذه هي أبعاد الخدمة اللوجستية التي تلخصها مذكرة سلاسل التوريد.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-5","courseId":"logistics","topicId":"scm","level":"تحدي","prompt":"إذا تم تحسين النقل لكن تأخر الاستلام ومعلومات الطلب، فالنتيجة:","choices":["نجاح كامل لأن النقل أرخص","زيادة قيمة حيازية","لا تتحقق خدمة السلسلة المتكاملة لأن التدفقات مترابطة","إلغاء الحاجة للمورد"],"correctIndex":2,"explanation":"تكامل الأنشطة وتبادل المعلومات ضروريان؛ تحسين نشاط منفرد لا يكفي.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-6","courseId":"logistics","topicId":"scm","level":"أساسي","prompt":"العميل النهائي في سلسلة التوريد هو:","choices":["مخزن وسيط","المستفيد النهائي الذي تنتهي عنده حركة المنتج والخدمة","بداية كل تدفق","قسم المشتريات"],"correctIndex":1,"explanation":"المخرجات تُسلم للعميل النهائي، مع احتمال رجوع المنتجات في التدفق العكسي.","ruleHint":"التدفقات الثلاثة: مواد + معلومات + أموال | قاعدة الـ 7Rs للخدمة اللوجستية."},{"id":"logistics-mcq-7","courseId":"logistics","topicId":"value","level":"أساسي","prompt":"القيمة الزمنية للمنتج تتحقق أساسًا عبر:","choices":["التخزين الذي يوفره وقت الحاجة","زيادة الإعلان","خفض الأجور","تغيير العلامة"],"correctIndex":0,"explanation":"التخزين يتيح توافر المنتج في الوقت المناسب.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-8","courseId":"logistics","topicId":"value","level":"متوسط","prompt":"القيمة المكانية ترتبط غالبًا بـ:","choices":["اختيار العمال","الجرد السنوي","الخصم النقدي","النقل إلى المكان المناسب"],"correctIndex":3,"explanation":"النقل يضيف قيمة مكانية بوضع المنتج في المكان الذي يطلبه العميل.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-9","courseId":"logistics","topicId":"value","level":"متوسط","prompt":"القيمة الشكلية تنشأ غالبًا من:","choices":["النقل فقط","التخزين فقط","البيع الآجل","الإنتاج والعمليات والتصنيع"],"correctIndex":3,"explanation":"تنتج عن تحويل المدخلات إلى شكل أو منتج يحتاجه العميل.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-10","courseId":"logistics","topicId":"value","level":"تحدي","prompt":"أي عبارة تحقق هدف \"صفر تأخير\" بصورة منطقية؟","choices":["زيادة المخزون بلا حد","مواءمة الطلب والمخزون والنقل ومواعيد الموردين","تقليل فحص الاستلام","إلغاء التخطيط"],"correctIndex":1,"explanation":"الوقت المناسب يعتمد على تنسيق المورد والتخزين والنقل والمعلومات.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-11","courseId":"logistics","topicId":"value","level":"أساسي","prompt":"هدف \"صفر أوراق\" يعني:","choices":["منع توثيق العمليات","تجاهل الفواتير","استخدام التبادل الإلكتروني وتقليل المعاملات الورقية","إلغاء أوامر الشراء"],"correctIndex":2,"explanation":"التقنية والوثائق الإلكترونية تقلل الورق وتسرع تبادل البيانات.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-12","courseId":"logistics","topicId":"proc","level":"أساسي","prompt":"أي ترتيب أقرب لدورة الشراء؟","choices":["تحديد الاحتياج، طلب شراء، تقييم مورد، أمر توريد، استلام وفحص، تسوية مستندات","تخزين ثم إنتاج ثم إعلان","فاتورة ثم مواصفات ثم حاجة","استلام ثم طلب ثم بحث عن مورد"],"correctIndex":0,"explanation":"تبدأ الدورة بتحديد الحاجة وتنتهي بتوثيق الاستلام والمراجعة.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-13","courseId":"logistics","topicId":"proc","level":"متوسط","prompt":"لماذا لا يكفي اختيار المورد ذي السعر الأقل؟","choices":["لأن الشراء لا يحتاج مواصفات","لأن السعر لا يدخل في القرار","لأن الموردين متساوون دائمًا","لأن الجودة والالتزام والقدرة والتوقيت والتكلفة الكلية مهمة أيضًا"],"correctIndex":3,"explanation":"القرار يوازن عوامل متعددة ويختار أفضل قيمة، لا أدنى سعر منفرد.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-14","courseId":"logistics","topicId":"proc","level":"أساسي","prompt":"أي مستند يحدد الكمية والمواصفات المطلوب شراؤها داخليًا؟","choices":["كشف الأجور","محضر الجرد السنوي","طلب الشراء","إيصال صرف عميل"],"correctIndex":2,"explanation":"طلب الشراء يوثق الحاجة الداخلية قبل التواصل أو إصدار أمر التوريد.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-15","courseId":"logistics","topicId":"proc","level":"متوسط","prompt":"ما الذي يساعد في تقييم المورد؟","choices":["الجودة والسعر والالتزام بالتسليم والقدرة المالية والإنتاجية","اسم المورد فقط","لون العبوة فقط","عدد صفحات العقد"],"correctIndex":0,"explanation":"تقييم المورد يشمل الأداء والقدرة والمواصفات والالتزام.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-16","courseId":"logistics","topicId":"proc","level":"تحدي","prompt":"مورد يضمن جودة عالية لكنه يتكرر في التأخير. أفضل إجراء هو:","choices":["إلغاء مواصفات الجودة","تقييم الأداء وتحديد أثره على خدمة العميل ثم الاتفاق على خطة أو مصدر بديل","زيادة الطلب دون متابعة","تجاهل التأخير"],"correctIndex":1,"explanation":"الموازنة بين الجودة والالتزام تتطلب متابعة ومصادر بديلة.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-17","courseId":"logistics","topicId":"proc","level":"متوسط","prompt":"سجل الموردين يفيد أساسًا في:","choices":["إدارة أجازات العمال","حساب الطلب اليومي فقط","حفظ معلومات الموردين وتاريخ التعامل والأداء","تحديد سعر البيع النهائي"],"correctIndex":2,"explanation":"السجل يدعم المقارنة والاختيار وتوثيق تاريخ التوريد.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-18","courseId":"logistics","topicId":"warehouse","level":"أساسي","prompt":"أي عمل من أعمال المخزن؟","choices":["الاستلام والفحص والترميز والتخزين والصرف والجرد","تسعير المنافسين","تعيين المورد","تحديد حملة إعلانية"],"correctIndex":0,"explanation":"هذه أعمال تشغيلية للمخزن على دورة الصنف.","ruleHint":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية."},{"id":"logistics-mcq-19","courseId":"logistics","topicId":"warehouse","level":"متوسط","prompt":"المخزون الموسمي يُحتفظ به غالبًا من أجل:","choices":["زيادة أخطاء الطلب","إلغاء الشراء","تخفيض جودة الخدمة","مواجهة تغير متوقع في الطلب أو الإنتاج عبر المواسم"],"correctIndex":3,"explanation":"يخدم تقلبًا موسميًا متوقعًا في التوافر أو الطلب.","ruleHint":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية."},{"id":"logistics-mcq-20","courseId":"logistics","topicId":"warehouse","level":"متوسط","prompt":"الجرد المستمر يختلف عن الجرد الدوري لأنه:","choices":["يمنع الفحص","يحدّث سجل الكميات مع حركات المخزون باستمرار","يحدث مرة واحدة في السنة فقط","لا يقارن الدفاتر بالواقع"],"correctIndex":1,"explanation":"الجرد المستمر يتابع الرصيد مع كل حركة، بينما الدوري يتم في مواعيد محددة.","ruleHint":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية."},{"id":"logistics-mcq-21","courseId":"logistics","topicId":"warehouse","level":"تحدي","prompt":"ظهور عجز عند الجرد يتطلب أولًا:","choices":["إيقاف نظام المخزن","إخفاء الفرق","التحقق من المستندات والحركة وأسباب الفقد ثم توثيق المعالجة","تعديل الرقم بلا فحص"],"correctIndex":2,"explanation":"لا تُسوّى الفروق قبل التحقق من التسجيل والصرف والاستلام.","ruleHint":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية."},{"id":"logistics-mcq-22","courseId":"logistics","topicId":"warehouse","level":"متوسط","prompt":"من فوائد المخزون الاحتياطي:","choices":["ضمان عدم وجود راكد","خفض كل التكاليف دائمًا","إلغاء الحاجة للتنبؤ","تقليل احتمال توقف الإنتاج أو عدم تلبية الطلب عند تأخر التوريد"],"correctIndex":3,"explanation":"المخزون الاحتياطي يحمي مستوى الخدمة مع موازنة تكلفة الاحتفاظ.","ruleHint":"الجرد المستمر يحدّث مع كل حركة | الدوري في مواعيد محددة | الفروق تُبحث قبل التسوية."},{"id":"logistics-mcq-23","courseId":"logistics","topicId":"transport","level":"أساسي","prompt":"أي مجموعة مناسبة لاختيار وسيلة النقل؟","choices":["التكلفة والسرعة والاعتمادية والسعة وطبيعة البضاعة","اللون والشعار فقط","عدد الموظفين فقط","نوع الفاتورة وحده"],"correctIndex":0,"explanation":"اختيار النقل يوازن خدمة العميل والتكلفة والقيود التشغيلية.","ruleHint":"المفاضلة الأساسية: التكلفة الكلية مقابل السرعة والحفظ وموعد العميل."},{"id":"logistics-mcq-24","courseId":"logistics","topicId":"transport","level":"متوسط","prompt":"شحنة سريعة التلف تحتاج وسيلة نقل:","choices":["الأقل تكلفة فقط","تراعي زمن الوصول والحفظ المناسب حتى لو تغيرت التكلفة","غير الموثقة","الأبطأ دائمًا"],"correctIndex":1,"explanation":"خصائص المنتج تحدد أولوية السرعة والحفظ.","ruleHint":"المفاضلة الأساسية: التكلفة الكلية مقابل السرعة والحفظ وموعد العميل."},{"id":"logistics-mcq-25","courseId":"logistics","topicId":"transport","level":"تحدي","prompt":"خفض تكلفة النقل بدمج الشحنات قد يضر الخدمة إذا:","choices":["تحسنت البيانات","زاد زمن الانتظار أو تعذر تلبية موعد العميل","تحسنت الاستفادة من السعة","انخفض عدد الرحلات"],"correctIndex":1,"explanation":"يجب المفاضلة بين وفورات الحجم ومستوى الخدمة والموعد.","ruleHint":"المفاضلة الأساسية: التكلفة الكلية مقابل السرعة والحفظ وموعد العميل."},{"id":"logistics-mcq-26","courseId":"logistics","topicId":"transport","level":"أساسي","prompt":"من عناصر نظام التوزيع اللوجستي:","choices":["الإعلان فقط","الإنتاج فقط","النقل والتخزين والطلبات والمعلومات وخدمة العملاء","التصنيع فقط"],"correctIndex":2,"explanation":"التوزيع شبكة أنشطة متعاونة وليست حركة سيارة وحدها.","ruleHint":"المفاضلة الأساسية: التكلفة الكلية مقابل السرعة والحفظ وموعد العميل."},{"id":"logistics-mcq-27","courseId":"logistics","topicId":"tech","level":"أساسي","prompt":"ما وظيفة GPS في اللوجستيات؟","choices":["تشفير العقود فقط","إدارة الرواتب","ترميز الأجور","تحديد الموقع وتتبع المسار والشحنة"],"correctIndex":3,"explanation":"GPS يدعم معرفة الموقع والتتبع والتوجيه.","ruleHint":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية."},{"id":"logistics-mcq-28","courseId":"logistics","topicId":"tech","level":"متوسط","prompt":"RFID يُستخدم أساسًا في:","choices":["التعرف اللاسلكي على الأصناف وتتبع حركتها","تسعير النقل","إنتاج جدول الطلب","حساب تكلفة العامل"],"correctIndex":0,"explanation":"وسوم RFID تساعد في التعرف والتتبع دون قراءة يدوية لكل رمز.","ruleHint":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية."},{"id":"logistics-mcq-29","courseId":"logistics","topicId":"tech","level":"متوسط","prompt":"WMS هو نظام لإدارة:","choices":["الموارد البشرية فقط","الإعلانات","عمليات المخازن ومواقع الأصناف والحركات","سعر الفائدة"],"correctIndex":2,"explanation":"Warehouse Management System يدير عمليات المخزن.","ruleHint":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية."},{"id":"logistics-mcq-30","courseId":"logistics","topicId":"tech","level":"تحدي","prompt":"أداة مناسبة لربط أوامر الشراء والفواتير إلكترونيًا بين شركتين:","choices":["EDI","RFID","WMS","GPS"],"correctIndex":0,"explanation":"EDI يتيح تبادل المستندات والبيانات التجارية إلكترونيًا.","ruleHint":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية."},{"id":"logistics-mcq-31","courseId":"logistics","topicId":"risk","level":"أساسي","prompt":"الترتيب المنطقي لإدارة المخاطر هو:","choices":["تخزين، صرف، جرد","نقل، سعر، بيع","تجاهل، شراء، إعلان","تحديد، تقييم، معالجة/خطة استجابة، متابعة"],"correctIndex":3,"explanation":"تبدأ الإدارة بحصر الخطر وتحليل أثره ثم تخفيفه ومتابعته.","ruleHint":"المخاطر: تحديد → تقييم → استجابة → متابعة | العكسية = مرتجعات | الخضراء = بيئة وهدر."},{"id":"logistics-mcq-32","courseId":"logistics","topicId":"risk","level":"متوسط","prompt":"نظام SCOR يصف دورة سلسلة التوريد غالبًا بـ:","choices":["Need, Want, Demand, Exchange","Plan, Source, Make, Deliver, Return","Buy, Sell, Advertise, Close","Store, Price, Pay, Hire"],"correctIndex":1,"explanation":"إطار SCOR يربط التخطيط والتوريد والتصنيع والتسليم والمرتجعات.","ruleHint":"المخاطر: تحديد → تقييم → استجابة → متابعة | العكسية = مرتجعات | الخضراء = بيئة وهدر."},{"id":"logistics-mcq-33","courseId":"logistics","topicId":"risk","level":"متوسط","prompt":"أي ممارسة أقرب للوجستيات الخضراء؟","choices":["إتلاف المرتجعات كلها","توسيع التخزين دون طلب","تحسين مسارات النقل وتقليل الهدر والانبعاثات والتغليف غير الضروري","زيادة الرحلات الفارغة"],"correctIndex":2,"explanation":"الاستدامة اللوجستية تقلل الأثر والهدر مع الحفاظ على الخدمة.","ruleHint":"المخاطر: تحديد → تقييم → استجابة → متابعة | العكسية = مرتجعات | الخضراء = بيئة وهدر."},{"id":"logistics-mcq-34","courseId":"logistics","topicId":"risk","level":"تحدي","prompt":"استرجاع منتج معيب لإصلاحه أو تدويره يدخل ضمن:","choices":["التسعير النفسي","اللوجستيات العكسية","التوزيع المكثف","الجرد الدوري"],"correctIndex":1,"explanation":"التدفق العكسي يتعامل مع المرتجعات والإصلاح وإعادة الاستخدام والتدوير.","ruleHint":"المخاطر: تحديد → تقييم → استجابة → متابعة | العكسية = مرتجعات | الخضراء = بيئة وهدر."},{"id":"logistics-mcq-35","courseId":"logistics","topicId":"value","level":"متوسط","prompt":"إتاحة منتج في المكان والوقت المناسبين تضيف أساسًا:","choices":["قيمة مكانية وزمنية","قيمة إعلانية","قيمة مالية محاسبية فقط","قيمة شكلية فقط"],"correctIndex":0,"explanation":"النقل يدعم القيمة المكانية، والتخزين والتوقيت يدعمان القيمة الزمنية.","ruleHint":"شكلية = إنتاج | مكانية = نقل | زمنية = تخزين | حيازية = إتاحة وتملك للعميل."},{"id":"logistics-mcq-36","courseId":"logistics","topicId":"proc","level":"أساسي","prompt":"ما الخطوة المنطقية قبل إصدار أمر الشراء؟","choices":["إغلاق سجل الاستلام","تسليم المرتجع للمستهلك","إلغاء الفحص","تحديد الاحتياج والمواصفات واختيار المورد المناسب"],"correctIndex":3,"explanation":"تحديد الحاجة والمواصفات وتقييم المورد يسبقان أمر الشراء.","ruleHint":"طلب الشراء = مستند داخلي | أمر التوريد = تعاقد خارجي | المعيار = أفضل قيمة لا أقل سعر."},{"id":"logistics-mcq-37","courseId":"logistics","topicId":"procurement_eval","level":"متوسط","prompt":"مورد سعره أقل لكنه يتأخر ويتسبب في توقف الإنتاج. ما الأساس الأفضل للمقارنة؟","choices":["التكلفة الكلية والجودة والالتزام وأثر التأخير","سعر الوحدة فقط","لون مستند المورد","عدد صفحات الفاتورة فقط"],"correctIndex":0,"explanation":"القرار يوازن السعر مع الجودة والموعد وأثر التأخير.","ruleHint":"التكلفة الكلية = سعر الوحدة + النقل + العيوب + أثر التأخير + المخزون الاحتياطي."},{"id":"logistics-mcq-38","courseId":"logistics","topicId":"warehouse_flow","level":"أساسي","prompt":"عند استلام شحنة، ما الإجراء الرقابي الأول الأنسب؟","choices":["تخزينها بلا فحص","صرفها قبل التسجيل","مطابقة الكمية والمواصفات والمستندات","تعديل الرصيد قبل العد"],"correctIndex":2,"explanation":"المطابقة والفحص عند الاستلام يمنعان إدخال بيانات غير مطابقة.","ruleHint":"لا تخزين قبل المطابقة، ولا صرف بدون موافقة، ولا تسوية بدون تحقيق."},{"id":"logistics-mcq-39","courseId":"logistics","topicId":"tech","level":"متوسط","prompt":"ما الدور الأقرب إلى ERP في المنشأة؟","choices":["اختيار المورد دون بيانات","ربط بيانات وموارد ووظائف المنشأة","قياس موقع الشاحنة وحده","طباعة ملصق المخزون فقط"],"correctIndex":1,"explanation":"ERP يربط بيانات ووظائف متعددة ضمن موارد المنشأة.","ruleHint":"GPS = موقع | RFID = تعرف لاسلكي | WMS = مخزن | ERP = موارد المنشأة | EDI = مستندات إلكترونية."},{"id":"logistics-mcq-40","courseId":"logistics","topicId":"scor","level":"متوسط","prompt":"في نموذج SCOR، أي تسلسل صحيح؟","choices":["Make ثم Plan ثم Return ثم Source ثم Deliver","Deliver ثم Make ثم Plan ثم Return ثم Source","Source ثم Return ثم Plan ثم Deliver ثم Make","Plan ثم Source ثم Make ثم Deliver ثم Return"],"correctIndex":3,"explanation":"هذا هو ترتيب مراحل التخطيط والتوريد والتصنيع والتسليم والمرتجعات.","ruleHint":"الترتيب القياسي: Plan → Source → Make → Deliver → Return."},{"id":"logistics-mcq-41","courseId":"logistics","topicId":"logistics_kpis","level":"تحدي","prompt":"مورد يسلّم في الموعد لكن تتكرر أخطاء الكمية. أي مؤشر إضافي يلزم متابعته؟","choices":["لون بطاقة المخزن","عدد موظفي التسويق فقط","دقة الطلبات أو نسبة الشحنات المطابقة","عدد الإعلانات"],"correctIndex":2,"explanation":"الالتزام بالوقت وحده لا يقيس مطابقة الكمية والمواصفات.","ruleHint":"قياس متوازن: مؤشرات خدمة (دقة، التزام) + مؤشرات تكلفة (نقل، تخزين، تلف)."},{"id":"logistics-mcq-42","courseId":"logistics","topicId":"logistics_kpis","level":"متوسط","prompt":"كيف توازن المنشأة بين خفض المخزون وخدمة العميل؟","choices":["تزيد المخزون بلا حد","تتابع مستوى الخدمة ومخاطر النفاد وتكلفة الاحتفاظ معًا","تقلل المخزون دائمًا للصفر بلا بيانات","تتجاهل الطلب"],"correctIndex":1,"explanation":"يجب موازنة تكلفة المخزون مع تلبية الطلب واستمرارية التشغيل.","ruleHint":"قياس متوازن: مؤشرات خدمة (دقة، التزام) + مؤشرات تكلفة (نقل، تخزين، تلف)."}],"essays":[{"id":"logistics-essay-1","courseId":"logistics","topicId":"scm","prompt":"اشرح مفهوم سلسلة التوريد، وميّز بينها وبين نطاق اللوجستيات.","modelAnswer":"سلسلة التوريد شبكة الأطراف والأنشطة من المورد إلى العميل، وتشمل تدفق المواد والمعلومات والأموال. اللوجستيات جزء ينسق حركة المواد والمنتجات والتخزين وخدمة التدفق داخل الشبكة.","rubric":["تعريف السلسلة","تعريف نطاق اللوجستيات","التمييز مع مثال"],"keywords":[["السلسلة","سلسلة"],["نطاق","اللوجستيات"],["التمييز"]]},{"id":"logistics-essay-2","courseId":"logistics","topicId":"value","prompt":"اشرح أبعاد القيمة اللوجستية وأهداف التشغيل الخمسة.","modelAnswer":"القيمة الشكلية من الإنتاج، والمكانية من النقل، والزمنية من التخزين، والحيازية من إتاحة المنتج. وتستهدف الإدارة تقليل المخزون والأخطاء والأوراق والتلف والتأخير.","rubric":["أبعاد القيمة","الأهداف الخمسة","الموازنة مع خدمة العميل"],"keywords":[["أبعاد","القيمة"],["الأهداف","الخمسة"],["الموازنة","خدمة","العميل"]]},{"id":"logistics-essay-3","courseId":"logistics","topicId":"proc","prompt":"اكتب دورة الشراء واذكر معايير اختيار المورد المناسب.","modelAnswer":"تحديد الاحتياج والمواصفات، طلب الشراء، البحث وتقييم الموردين، إصدار أمر التوريد، الاستلام والفحص، ثم مراجعة الفاتورة. معايير الاختيار: الجودة والسعر والقدرة والالتزام والوقت.","rubric":["خطوات الدورة","ثلاثة معايير صحيحة","سبب عدم كفاية السعر وحده"],"keywords":[["الدورة"],["معايير","صحيحة"],["عدم","كفاية","السعر","وحده","والسعر"]]},{"id":"logistics-essay-4","courseId":"logistics","topicId":"warehouse","prompt":"اشرح أهمية المخازن ووظائفها وإجراءات الجرد.","modelAnswer":"المخازن تضمن تلبية الطلب وتدعم الإنتاج وتحمي من الفقد. وتشمل وظائفها الاستلام والفحص والترميز والتخزين والصرف. الجرد دوري أو مستمر وتُراجع الفروق قبل التسوية.","rubric":["أهمية المخزن","أربع وظائف","أنواع الجرد ومعالجة الفرق"],"keywords":[["أهمية","المخزن"],["وظائف","وظائفها"],["أنواع","الجرد","ومعالجة","الفرق"]]},{"id":"logistics-essay-5","courseId":"logistics","topicId":"transport","prompt":"كيف تختار المنشأة وسيلة نقل مناسبة؟ وضح التنازل بين التكلفة والخدمة.","modelAnswer":"تقارن التكلفة والسرعة والاعتمادية والسعة والمسافة وطبيعة المنتج. النقل الأرخص قد يرفع زمن الانتظار أو التلف، والأسرع قد يزيد التكلفة.","rubric":["عوامل الاختيار","مفاضلة واضحة","ربط القرار بخصائص الشحنة"],"keywords":[["الاختيار"],["مفاضلة","واضحة"],["بخصائص","الشحنة"]]},{"id":"logistics-essay-6","courseId":"logistics","topicId":"tech","prompt":"قارن بين GPS وRFID وWMS وERP وEDI في الاستخدام اللوجستي.","modelAnswer":"GPS للموقع والتتبع، RFID للتعرف اللاسلكي، WMS لإدارة المخزن، ERP لربط موارد المنشأة، وEDI لتبادل المستندات التجارية إلكترونيًا.","rubric":["أربع أدوات ووظائفها","تمييز نظم المواقع والمخزن","أثر التكامل"],"keywords":[["أدوات","ووظائفها"],["تمييز","نظم","المواقع","والمخزن","المخزن"],["التكامل"]]},{"id":"logistics-essay-7","courseId":"logistics","topicId":"risk","prompt":"ما المقصود باللوجستيات العكسية والخضراء؟","modelAnswer":"العكسية تدير عودة المنتج أو العبوة للإصلاح أو إعادة الاستخدام أو التدوير. الخضراء تقلل الأثر البيئي عبر خفض الانبعاثات والهدر والتغليف والرحلات غير الضرورية.","rubric":["تعريف العكسية","تعريف الخضراء","مثال تطبيقي"],"keywords":[["العكسية"],["الخضراء"],["تطبيقي"]]},{"id":"logistics-essay-8","courseId":"logistics","topicId":"scm","prompt":"اشرح نموذج SCOR وكيف يساعد في تحليل تأخر الطلب.","modelAnswer":"يجمع النموذج العمليات في Plan وSource وMake وDeliver وReturn. يساعد في تحديد المرحلة التي ظهر فيها التأخير وقياس أدائها.","rubric":["تعداد المراحل","ربط الحالة بمرحلة محددة","ربطه بقياس الأداء"],"keywords":[["تعداد","المراحل"],["الحالة","بمرحلة","المرحلة"],["بقياس","الأداء"]]}],"cases":[{"id":"logistics-case-1","courseId":"logistics","topicId":"procurement_eval","title":"مورد منخفض السعر","scenario":"عرض مورد أقل سعرًا لكنه يتأخر كثيرًا، ومورد آخر أغلى قليلًا يحقق المواصفات والموعد. اكتب قرارًا مبررًا.","modelKey":"قارن التكلفة الكلية وأثر التأخير على المخزون والإنتاج وخدمة العميل، ثم اختر المورد الأفضل قيمة لا الأرخص تلقائيًا.","rubric":["مقارنة التكلفة الكلية وأثر التأخير","اختيار أفضل قيمة لا الأرخص","مؤشرات متابعة ومورد بديل"],"keywords":[["التكلفة","الكلية","وأثر","التأخير"],["اختيار","أفضل","قيمة","الأرخص","الأفضل"],["مؤشرات","متابعة","ومورد","بديل","المورد"]]},{"id":"logistics-case-2","courseId":"logistics","topicId":"warehouse","title":"نفاد صنف","scenario":"مصنع يواجه توقفًا بسبب تأخر شحنة خام. حلل دور المخزون الاحتياطي والمورد البديل.","modelKey":"المخزون الاحتياطي يحمي الاستمرار خلال مهلة التوريد؛ يحدد مستوى إعادة الطلب وفق الاستخدام والمهلة، مع وجود مصدر بديل.","rubric":["دور المخزون الاحتياطي","مستوى إعادة الطلب","مصدر بديل وخطة استجابة"],"keywords":[["دور","المخزون","الاحتياطي"],["مستوى","إعادة","الطلب"],["مصدر","بديل","وخطة","استجابة"]]},{"id":"logistics-case-3","courseId":"logistics","topicId":"transport","title":"اختيار نقل","scenario":"منتج حساس للحرارة يجب وصوله خلال يومين. قارن بين وسيلتين إحداهما أرخص وأبطأ.","modelKey":"تُعطى أولوية لزمن الوصول والحفظ والاعتمادية، ثم تقارن التكلفة الكلية لتفادي التلف والخسارة.","rubric":["أولوية السرعة والحفظ","مقارنة التكلفة الكلية","أثر التلف والخسارة"],"keywords":[["أولوية","السرعة","والحفظ"],["التكلفة","الكلية"],["التلف","والخسارة"]]},{"id":"logistics-case-4","courseId":"logistics","topicId":"tech","title":"تتبع المخزن","scenario":"منشأة تخطئ في مواقع الأصناف وتفقد وقتًا عند التجهيز. اقترح أدوات ومؤشرات.","modelKey":"استخدام ترميز/RFID مع WMS لتحديد الموقع والحركة، وقياس دقة الرصيد وزمن التجهيز.","rubric":["أدوات RFID وWMS","الربط عبر ERP أو EDI","مؤشرات دقة وزمن التجهيز"],"keywords":[["أدوات","RFID","وWMS","WMS"],["الربط","عبر","ERP","EDI"],["مؤشرات","دقة","وزمن","التجهيز"]]},{"id":"logistics-case-5","courseId":"logistics","topicId":"warehouse_flow","title":"فرق الجرد","scenario":"سجل المخزن يظهر 240 وحدة، بينما العد الفعلي أظهر 218 وحدة. وضح خطوات التحقق.","modelKey":"أعيد العد وأراجع المستندات منذ آخر جرد، ثم أحدد سبب الفرق وأوثقه وأطلب اعتماد التسوية.","rubric":["إعادة العد والمراجعة","مطابقة المستندات والحركات","اعتماد التسوية ومنع التكرار"],"keywords":[["إعادة","العد","والمراجعة"],["مطابقة","المستندات","والحركات"],["اعتماد","التسوية","ومنع","التكرار"]]}]}];
+      const STORAGE_KEY = 'madarekStandaloneV1';
+      const LETTERS = ['أ', 'ب', 'ج', 'د', 'هـ'];
+
+      const state = {
+        route: 'home',
+        courseId: COURSES[0] ? COURSES[0].id : '',
+        tab: 'review',
+        reviewFilterTopic: '',
+        openFlashcards: {},
+        mcqTopic: '',
+        mcqLevel: '',
+        openEssayModel: {},
+        essayDrafts: {},
+        essayGrades: {},
+        exam: null, // active exam session
+        examResult: null,
+        examCount: 15,
+        examMinutes: 15,
+        examTimerId: null,
+        store: loadStore()
+      };
+
+      function defaultStore() {
+        return {
+          answers: {}, // key: courseId:questionId
+          essays: {},  // key: courseId:itemId
+          exams: [],
+          notes: [],
+          theme: 'light'
+        };
+      }
+
+      function loadStore() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return defaultStore();
+          const parsed = JSON.parse(raw);
+          return {
+            answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
+            essays: parsed.essays && typeof parsed.essays === 'object' ? parsed.essays : {},
+            exams: Array.isArray(parsed.exams) ? parsed.exams : [],
+            notes: Array.isArray(parsed.notes) ? parsed.notes : [],
+            theme: parsed.theme === 'dark' ? 'dark' : 'light'
+          };
+        } catch (_e) {
+          return defaultStore();
+        }
+      }
+
+      function saveStore() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.store));
+        } catch (_e) {
+          showToast('تعذر الحفظ المحلي في هذا المتصفح.');
+        }
+      }
+
+      function applyTheme() {
+        const dark = state.store.theme === 'dark';
+        document.documentElement.classList.toggle('dark', dark);
+        const btn = document.getElementById('themeBtn');
+        if (btn) btn.textContent = dark ? 'فاتح' : 'داكن';
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2600);
+      }
+
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function getCourse(id) {
+        return COURSES.find(function (c) { return c.id === id; }) || COURSES[0];
+      }
+
+      function topicTitle(course, topicId) {
+        const t = course.topics.find(function (x) { return x.id === topicId; });
+        return t ? t.heading : 'عام';
+      }
+
+      function ansKey(courseId, qId) { return courseId + ':' + qId; }
+
+      // Arabic normalization & deterministic rubric grading
+      function normalizeArabic(text) {
+        return String(text || '')
+          .toLowerCase()
+          .replace(/[\u064B-\u065F\u0670]/g, '')
+          .replace(/ـ/g, '')
+          .replace(/[أإآٱ]/g, 'ا')
+          .replace(/ة/g, 'ه')
+          .replace(/ى/g, 'ي')
+          .replace(/[ؤ]/g, 'و')
+          .replace(/[ئ]/g, 'ي')
+          .replace(/[.,،؛:؟!()\[\]{}"'«»/\\\-–—+÷=×|]/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      function stemArabic(word) {
+        let w = word;
+        if (w.length > 5 && /^(وال|بال|كال|فال)/.test(w)) w = w.slice(3);
+        else if (w.length > 4 && /^(ال|لل|وب|ول)/.test(w)) w = w.slice(2);
+        if (w.length > 5 && /(ات|ون|ين|يه)$/.test(w)) w = w.slice(0, -2);
+        else if (w.length > 4 && /[هاي]$/.test(w)) w = w.slice(0, -1);
+        return w;
+      }
+
+      function gradeText(answerText, rubric, keywords, modelAnswer) {
+        const normalized = normalizeArabic(answerText);
+        const words = normalized ? normalized.split(' ').filter(Boolean) : [];
+        const stemmedSet = new Set(words.map(stemArabic));
+        const wordCount = words.length;
+        const modelWords = normalizeArabic(modelAnswer).split(' ').filter(function (w) { return w.length >= 3; });
+
+        const criteria = rubric.map(function (label, idx) {
+          const kw = keywords && keywords[idx] && keywords[idx].length ? keywords[idx] : label.split(' ');
+          const rawTerms = kw.map(function (t) { return t.trim(); }).filter(function (t) { return t.length >= 2; });
+          const matchedTerms = [];
+          const hintTerms = [];
+
+          rawTerms.forEach(function (term) {
+            const nt = normalizeArabic(term);
+            if (!nt) return;
+            const st = stemArabic(nt);
+            const isNum = /^\d+$/.test(nt);
+            const found = isNum
+              ? words.indexOf(nt) !== -1 || normalized.indexOf(nt) !== -1
+              : normalized.indexOf(nt) !== -1 || (st.length >= 3 && (stemmedSet.has(st) || words.some(function (w) { return stemArabic(w).indexOf(st.slice(0, 4)) === 0; })));
+            if (found) matchedTerms.push(term);
+            else hintTerms.push(term);
+          });
+
+          modelWords.filter(function (w) { return /^[a-z0-9]{2,}$/.test(w); }).forEach(function (code) {
+            if (rawTerms.some(function (t) { return normalizeArabic(t).indexOf(code) !== -1; }) && words.indexOf(code) !== -1 && matchedTerms.indexOf(code.toUpperCase()) === -1) {
+              matchedTerms.push(code.toUpperCase());
+            }
+          });
+
+          const threshold = rawTerms.length <= 2 ? 1 : Math.min(2, Math.ceil(rawTerms.length * 0.3));
+          const matched = wordCount >= 3 && matchedTerms.length >= Math.max(1, threshold);
+          return {
+            label: label,
+            matched: matched,
+            matchedTerms: Array.from(new Set(matchedTerms)).slice(0, 4),
+            hintTerms: Array.from(new Set(hintTerms)).slice(0, 4)
+          };
+        });
+
+        const score = criteria.filter(function (c) { return c.matched; }).length;
+        const maxScore = Math.max(1, rubric.length);
+        const pct = Math.round((score / maxScore) * 100);
+        let title = 'تحتاج إلى كتابة إجابة أكثر تفصيلًا';
+        let summary = 'ابدأ بتحديد الفكرة الرئيسية ثم أضف المفاهيم الناقصة أدناه.';
+        if (wordCount === 0) {
+          title = 'لم تكتب إجابة بعد';
+          summary = 'اكتب إجابتك بأسلوبك أولًا ليقوم النظام بتحليل النقاط المغطاة والناقصة.';
+        } else if (pct === 100) {
+          title = 'إجابة ممتازة ومكتملة';
+          summary = 'غطّيت جميع معايير التقييم الأساسية بنجاح.';
+        } else if (pct >= 65) {
+          title = 'إجابة جيدة جدًا';
+          summary = 'وصلت لمعظم النقاط المطلوبة. أضف العنصر الناقص للدرجة الكاملة.';
+        } else if (pct >= 33) {
+          title = 'إجابة جزئية';
+          summary = 'الفكرة العامة حاضرة لكن بعض عناصر الدرجة مفقودة.';
+        } else {
+          title = 'تحتاج مراجعة المفهوم';
+          summary = 'راجع التلميحات أو ملخص المحور ثم أعد المحاولة.';
+        }
+        return { score: score, maxScore: maxScore, pct: pct, wordCount: wordCount, criteria: criteria, title: title, summary: summary };
+      }
+
+      function explainWrong(q, selectedIdx) {
+        const chosen = q.choices[selectedIdx] || '';
+        const correct = q.choices[q.correctIndex] || '';
+        if (/فقط|دائمًا|حتمًا|مطلقًا|أبدًا|نهائيًا|وحده/.test(chosen) && !/فقط|دائمًا|حتمًا|مطلقًا|أبدًا|نهائيًا|وحده/.test(correct)) {
+          return 'تنبيه امتحاني: اختيارك يحتوي على تعميم أو حصر مبالغ فيه، بينما القاعدة العلمية أدق وأكثر توازنًا.';
+        }
+        if (/عكسية/.test(chosen) && /طردية/.test(correct)) return 'خلطت بين اتجاه العلاقة: العلاقة المطلوبة طردية (في نفس الاتجاه).';
+        if (/طردية/.test(chosen) && /عكسية/.test(correct)) return 'خلطت بين اتجاه العلاقة: العلاقة المطلوبة عكسية (زيادة أحدهما تنقص الآخر).';
+        if (/يمين/.test(chosen) && /يسار/.test(correct)) return 'الانتقال هنا نحو اليسار (نقص) وليس نحو اليمين (زيادة).';
+        if (/يسار/.test(chosen) && /يمين/.test(correct)) return 'الانتقال هنا نحو اليمين (زيادة) وليس نحو اليسار (نقص).';
+        if (/فائض طلب/.test(chosen) && /فائض عرض/.test(correct)) return 'عند السعر الأعلى من التوازن يحدث فائض عرض لا فائض طلب.';
+        if (/فائض عرض/.test(chosen) && /فائض طلب/.test(correct)) return 'عند السعر الأقل من التوازن يحدث فائض طلب لا فائض عرض.';
+        if (/حركة/.test(chosen) && /انتقال/.test(correct)) return 'القاعدة الذهبية: سعر السلعة نفسها يسبب حركة على المنحنى؛ أما العوامل الأخرى فتنقله.';
+        if (/انتقال/.test(chosen) && /حركة/.test(correct)) return 'عندما يتغير سعر السلعة نفسها فقط نتحرك على نفس المنحنى دون انتقاله.';
+        return 'اختيارك «' + chosen + '» لا يطابق المعيار المطلوب؛ قارنه بالإجابة الصحيحة «' + correct + '».';
+      }
+
+      function getMistakesList() {
+        const list = [];
+        COURSES.forEach(function (course) {
+          course.mcq.forEach(function (q) {
+            const rec = state.store.answers[ansKey(course.id, q.id)];
+            if (rec && (!rec.isCorrect || rec.flagged) && !rec.mastered) {
+              list.push({ course: course, q: q, rec: rec });
+            }
+          });
+        });
+        return list;
+      }
+
+      function updateNavState() {
+        document.querySelectorAll('.nav-btn[data-route]').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-route') === state.route);
+        });
+        const badge = document.getElementById('mistakeCount');
+        if (badge) {
+          const n = getMistakesList().length;
+          badge.textContent = String(n);
+          badge.hidden = n === 0;
+        }
+      }
+
+      function stopExamTimer() {
+        if (state.examTimerId) {
+          clearInterval(state.examTimerId);
+          state.examTimerId = null;
+        }
+      }
+
+      function formatClock(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+      }
+
+      function renderHome() {
+        const cards = COURSES.map(function (c) {
+          const total = c.mcq.length;
+          let correct = 0;
+          let answered = 0;
+          c.mcq.forEach(function (q) {
+            const r = state.store.answers[ansKey(c.id, q.id)];
+            if (r) {
+              answered++;
+              if (r.isCorrect) correct++;
+            }
+          });
+          const pct = total ? Math.round((correct / total) * 100) : 0;
+          return (
+            '<button type="button" class="course-card ' + esc(c.accent) + '" data-open-course="' + esc(c.id) + '">' +
+              '<h2 style="font-size:21px;font-weight:800">' + esc(c.title) + '</h2>' +
+              '<p style="margin:6px 0 0;color:var(--text-2);font-size:14px">' + esc(c.subtitle) + '</p>' +
+              '<div class="course-meta">' +
+                '<span>' + c.mcq.length + ' اختياري</span>' +
+                '<span>· ' + c.essays.length + ' مقالي</span>' +
+                '<span>· ' + c.cases.length + ' حالات</span>' +
+              '</div>' +
+              '<div style="margin-top:auto;padding-top:16px">' +
+                '<div class="row" style="font-size:13px;color:var(--text-3)">' +
+                  '<span>الإتقان</span><strong style="color:var(--text)">' + correct + '/' + total + ' (' + pct + '%)</strong>' +
+                '</div>' +
+                '<div class="progress-bar"><div class="progress-fill ' + esc(c.accent) + '" style="width:' + pct + '%"></div></div>' +
+              '</div>' +
+            '</button>'
+          );
+        }).join('');
+
+        return (
+          '<section class="hero">' +
+            '<h1>اختر المادة وابدأ المذاكرة</h1>' +
+            '<p>ملف واحد شامل يضم المواد الثلاث مع تصحيح ذكي فوري، شرح للأخطاء، وامتحانات موقتة تُحفظ محليًا على جهازك.</p>' +
+          '</section>' +
+          '<section class="grid-3">' + cards + '</section>' +
+          '<section class="card backup-bar">' +
+            '<span>تقدمك محفوظ تلقائيًا داخل هذا المتصفح. يمكنك حفظ نسخة احتياطية أو استعادتها على جهاز آخر.</span>' +
+            '<div class="row-start">' +
+              '<button type="button" class="btn btn-secondary btn-sm" id="exportBtn">تصدير نسخة احتياطية</button>' +
+              '<button type="button" class="btn btn-secondary btn-sm" id="importBtn">استيراد نسخة</button>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      function renderReview(course) {
+        const html = course.topics.map(function (t) {
+          const isOpen = Boolean(state.openFlashcards[t.id]);
+          const notes = state.store.notes.filter(function (n) { return n.courseId === course.id && n.topicId === t.id; });
+          const focused = state.reviewFilterTopic === t.id;
+          return (
+            '<article class="card" style="' + (focused ? 'border-color:#0f766e;' : '') + '">' +
+              '<div class="row">' +
+                '<h3 style="font-size:17px;font-weight:700">' + esc(t.heading) + '</h3>' +
+                '<button type="button" class="btn btn-soft btn-sm" data-jump-mcq="' + esc(t.id) + '">تدرّب على المحور</button>' +
+              '</div>' +
+              '<p style="margin:10px 0 0;color:var(--text-2);font-size:15px">' + esc(t.summary) + '</p>' +
+              (t.keyRule ? '<div class="rule-box"><strong>القاعدة الذهبية: </strong>' + esc(t.keyRule) + '</div>' : '') +
+              (t.flashQ ? (
+                '<div style="margin-top:12px">' +
+                  '<button type="button" class="btn btn-secondary btn-sm" data-toggle-fc="' + esc(t.id) + '">' + (isOpen ? 'إخفاء بطاقة المراجعة' : 'بطاقة مراجعة سريعة') + '</button>' +
+                  (isOpen ? '<div class="flashcard"><strong>' + esc(t.flashQ) + '</strong><p style="margin:8px 0 0;color:var(--text-2)">' + esc(t.flashA || '') + '</p></div>' : '') +
+                '</div>'
+              ) : '') +
+              '<div style="margin-top:12px">' +
+                notes.map(function (n) {
+                  return '<div class="note-item"><span>' + esc(n.content) + '</span><button type="button" class="btn btn-sm" style="padding:2px 8px;color:var(--red);background:none;border:0" data-del-note="' + esc(n.id) + '">حذف</button></div>';
+                }).join('') +
+                '<form data-note-form="' + esc(t.id) + '" style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">' +
+                  '<input class="input" style="flex:1;min-width:200px" name="note" placeholder="أضف ملاحظتك الخاصة لهذا المحور..." />' +
+                  '<button type="submit" class="btn btn-secondary btn-sm">+ حفظ ملاحظة</button>' +
+                '</form>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+        return '<div class="stack">' + html + '</div>';
+      }
+
+      function renderMcq(course) {
+        const filtered = course.mcq.filter(function (q) {
+          if (state.mcqTopic && q.topicId !== state.mcqTopic) return false;
+          if (state.mcqLevel && q.level !== state.mcqLevel) return false;
+          return true;
+        });
+
+        const topicOpts = '<option value="">كل المحاور (' + course.mcq.length + ')</option>' +
+          course.topics.map(function (t) {
+            return '<option value="' + esc(t.id) + '"' + (state.mcqTopic === t.id ? ' selected' : '') + '>' + esc(t.heading) + '</option>';
+          }).join('');
+
+        const levelOpts = ['','أساسي','متوسط','تحدي'].map(function (lvl) {
+          return '<option value="' + esc(lvl) + '"' + (state.mcqLevel === lvl ? ' selected' : '') + '>' + (lvl || 'كل المستويات') + '</option>';
+        }).join('');
+
+        const listHtml = filtered.map(function (q, idx) {
+          const rec = state.store.answers[ansKey(course.id, q.id)];
+          const answered = Boolean(rec);
+          const choicesHtml = q.choices.map(function (ch, ci) {
+            let cls = 'choice';
+            if (answered) {
+              if (ci === q.correctIndex) cls += ' correct';
+              else if (ci === rec.selectedIndex) cls += ' wrong';
+            }
+            return (
+              '<button type="button" class="' + cls + '" data-mcq-pick="' + esc(q.id) + '" data-ci="' + ci + '"' + (answered ? ' disabled' : '') + '>' +
+                '<span class="choice-letter">' + esc(LETTERS[ci] || ci + 1) + '</span>' +
+                '<span>' + esc(ch) + '</span>' +
+              '</button>'
+            );
+          }).join('');
+
+          return (
+            '<article class="card">' +
+              '<div class="row">' +
+                '<div class="row-start">' +
+                  '<span class="tag teal">سؤال ' + (idx + 1) + '</span>' +
+                  '<span class="tag">' + esc(topicTitle(course, q.topicId)) + '</span>' +
+                  '<span class="tag warn">' + esc(q.level) + '</span>' +
+                '</div>' +
+                '<div class="row-start">' +
+                  '<button type="button" class="btn btn-secondary btn-sm" data-mcq-flag="' + esc(q.id) + '">' + (rec && rec.flagged ? 'معلّم للمراجعة' : 'علّم') + '</button>' +
+                  (answered ? '<button type="button" class="btn btn-secondary btn-sm" data-mcq-reset="' + esc(q.id) + '">أعد المحاولة</button>' : '') +
+                '</div>' +
+              '</div>' +
+              '<p style="margin:12px 0 0;font-size:16px;font-weight:600">' + esc(q.prompt) + '</p>' +
+              '<div class="choices">' + choicesHtml + '</div>' +
+              (answered ? (
+                '<div class="explain-box ' + (rec.isCorrect ? 'ok' : 'bad') + '">' +
+                  '<strong>' + (rec.isCorrect ? 'إجابة صحيحة! ' : 'إجابة غير صحيحة. ') + '</strong>' +
+                  '<span>' + esc(q.explanation) + '</span>' +
+                  (!rec.isCorrect ? '<div class="hint-line">' + esc(explainWrong(q, rec.selectedIndex)) + '</div>' : '') +
+                  (q.ruleHint ? '<div class="hint-line"><strong>تذكير: </strong>' + esc(q.ruleHint) + '</div>' : '') +
+                '</div>'
+              ) : '') +
+            '</article>'
+          );
+        }).join('');
+
+        return (
+          '<div class="filters">' +
+            '<select class="select" id="mcqTopicSel">' + topicOpts + '</select>' +
+            '<select class="select" id="mcqLevelSel">' + levelOpts + '</select>' +
+            '<span class="tag" style="margin-right:auto">' + filtered.length + ' سؤال</span>' +
+          '</div>' +
+          '<div class="stack">' + (listHtml || '<div class="card empty">لا توجد أسئلة مطابقة للتصفية الحالية.</div>') + '</div>'
+        );
+      }
+
+      function renderEssayOrCase(course, mode) {
+        const items = mode === 'essay' ? course.essays : course.cases;
+        if (!items.length) return '<div class="card empty">لا توجد أسئلة في هذا القسم.</div>';
+
+        const html = items.map(function (item, idx) {
+          const key = ansKey(course.id, item.id);
+          const saved = state.store.essays[key] || {};
+          const draft = state.essayDrafts[key] !== undefined ? state.essayDrafts[key] : (saved.answerText || '');
+          const modelText = mode === 'essay' ? item.modelAnswer : item.modelKey;
+          const promptText = mode === 'essay' ? item.prompt : item.scenario;
+          const heading = mode === 'essay' ? 'سؤال مقالي ' + (idx + 1) : (item.title || 'حالة تطبيقية ' + (idx + 1));
+          const grade = state.essayGrades[key] || null;
+          const showModel = Boolean(state.openEssayModel[key]);
+          const checks = Array.isArray(saved.checks) ? saved.checks : [];
+
+          return (
+            '<article class="card">' +
+              '<div class="row">' +
+                '<div class="row-start"><span class="tag teal">' + esc(heading) + '</span><span class="tag">' + esc(topicTitle(course, item.topicId)) + '</span></div>' +
+                (saved.finalScore !== undefined ? '<span class="tag ok">درجتك: ' + saved.finalScore + '/' + (item.rubric.length || 1) + '</span>' : '') +
+              '</div>' +
+              '<p style="margin:12px 0 0;font-size:15.5px;font-weight:600">' + esc(promptText) + '</p>' +
+              '<textarea class="textarea" style="margin-top:12px" data-essay-input="' + esc(key) + '" placeholder="اكتب إجابتك هنا ثم اضغط صحّح إجابتي...">' + esc(draft) + '</textarea>' +
+              '<div class="row-start" style="margin-top:10px">' +
+                '<button type="button" class="btn btn-primary btn-sm" data-grade-essay="' + esc(item.id) + '" data-mode="' + esc(mode) + '">صحّح إجابتي</button>' +
+                '<button type="button" class="btn btn-secondary btn-sm" data-toggle-model="' + esc(key) + '">' + (showModel ? 'إخفاء الإجابة النموذجية' : 'اكشف الإجابة النموذجية') + '</button>' +
+              '</div>' +
+              (grade ? (
+                '<div class="explain-box ' + (grade.pct >= 65 ? 'ok' : 'bad') + '">' +
+                  '<strong>' + esc(grade.title) + ' (' + grade.score + '/' + grade.maxScore + ' · ' + grade.pct + '%)</strong>' +
+                  '<p style="margin:4px 0 0">' + esc(grade.summary) + '</p>' +
+                '</div>'
+              ) : '') +
+              '<div style="margin-top:12px">' +
+                '<strong style="font-size:13.5px;color:var(--text-2)">معايير التقييم الذاتي:</strong>' +
+                item.rubric.map(function (r, ri) {
+                  const autoMatched = grade && grade.criteria[ri] && grade.criteria[ri].matched;
+                  const checked = checks.indexOf(ri) !== -1;
+                  const hints = grade && grade.criteria[ri] && !grade.criteria[ri].matched ? grade.criteria[ri].hintTerms : [];
+                  return (
+                    '<label class="rubric-item' + (autoMatched || checked ? ' matched' : '') + '">' +
+                      '<input type="checkbox" data-rubric-check="' + esc(key) + '" data-ri="' + ri + '"' + (checked ? ' checked' : '') + ' />' +
+                      '<div><div>' + esc(r) + '</div>' +
+                        (hints && hints.length ? '<div style="font-size:12.5px;color:var(--text-3)">مفاهيم مقترحة: ' + esc(hints.join('، ')) + '</div>' : '') +
+                      '</div>' +
+                    '</label>'
+                  );
+                }).join('') +
+              '</div>' +
+              (showModel ? '<div class="rule-box" style="margin-top:12px"><strong>الإجابة النموذجية:</strong><p style="margin:6px 0 0">' + esc(modelText) + '</p></div>' : '') +
+            '</article>'
+          );
+        }).join('');
+
+        return '<div class="stack">' + html + '</div>';
+      }
+
+      function renderExam(course) {
+        if (state.exam) {
+          const ex = state.exam;
+          const answeredCount = Object.keys(ex.picks).length;
+          const qCards = ex.questions.map(function (q, idx) {
+            const picked = ex.picks[q.id];
+            return (
+              '<article class="card">' +
+                '<div class="row-start"><span class="tag teal">سؤال ' + (idx + 1) + ' / ' + ex.questions.length + '</span><span class="tag">' + esc(topicTitle(course, q.topicId)) + '</span></div>' +
+                '<p style="margin:12px 0 0;font-size:15.5px;font-weight:600">' + esc(q.prompt) + '</p>' +
+                '<div class="choices">' +
+                  q.choices.map(function (ch, ci) {
+                    return (
+                      '<button type="button" class="choice' + (picked === ci ? ' selected' : '') + '" data-exam-pick="' + esc(q.id) + '" data-ci="' + ci + '">' +
+                        '<span class="choice-letter">' + esc(LETTERS[ci] || ci + 1) + '</span>' +
+                        '<span>' + esc(ch) + '</span>' +
+                      '</button>'
+                    );
+                  }).join('') +
+                '</div>' +
+              '</article>'
+            );
+          }).join('');
+
+          return (
+            '<div class="exam-bar">' +
+              '<div class="row-start"><strong>أجبت على ' + answeredCount + ' من ' + ex.questions.length + '</strong></div>' +
+              '<div class="timer' + (ex.remainingSec <= 60 ? ' low' : '') + '" id="examTimer">' + formatClock(ex.remainingSec) + '</div>' +
+              '<div class="row-start">' +
+                '<button type="button" class="btn btn-primary btn-sm" id="submitExamBtn">إنهاء وتسليم</button>' +
+                '<button type="button" class="btn btn-secondary btn-sm" id="cancelExamBtn">إلغاء</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="stack">' + qCards + '</div>'
+          );
+        }
+
+        if (state.examResult) {
+          const res = state.examResult;
+          const wrongHtml = res.wrong.map(function (item) {
+            return (
+              '<article class="card">' +
+                '<span class="tag bad">مراجعة خطأ</span>' +
+                '<p style="margin:8px 0 0;font-weight:600">' + esc(item.q.prompt) + '</p>' +
+                '<p style="margin:6px 0 0;font-size:14px;color:var(--red)">اختيارك: ' + esc(item.picked !== undefined ? item.q.choices[item.picked] : 'لم يُجب') + '</p>' +
+                '<p style="margin:4px 0 0;font-size:14px;color:var(--green)">الصحيح: ' + esc(item.q.choices[item.q.correctIndex]) + '</p>' +
+                '<p style="margin:6px 0 0;font-size:13.5px;color:var(--text-2)">' + esc(item.q.explanation) + '</p>' +
+              '</article>'
+            );
+          }).join('');
+
+          return (
+            '<div class="card">' +
+              '<h2 style="font-size:22px;font-weight:800">نتيجة الامتحان</h2>' +
+              '<div class="stat-grid">' +
+                '<div class="stat-box"><div class="stat-val" style="color:var(--teal)">' + res.pct + '%</div><div class="stat-lbl">النسبة النهائية</div></div>' +
+                '<div class="stat-box"><div class="stat-val">' + res.correct + ' / ' + res.total + '</div><div class="stat-lbl">الإجابات الصحيحة</div></div>' +
+                '<div class="stat-box"><div class="stat-val" style="font-size:16px">' + esc(res.weakestTopic || 'ممتاز') + '</div><div class="stat-lbl">أضعف محور</div></div>' +
+              '</div>' +
+              '<button type="button" class="btn btn-primary" id="newExamBtn">بدء امتحان جديد</button>' +
+            '</div>' +
+            (res.wrong.length ? '<h3 style="margin:22px 0 12px;font-size:18px">الأسئلة التي تحتاج مراجعة (' + res.wrong.length + ')</h3><div class="stack">' + wrongHtml + '</div>' : '<div class="card empty" style="margin-top:16px">أحسنت! لم تخطئ في أي سؤال.</div>')
+          );
+        }
+
+        const maxQ = course.mcq.length;
+        const countOptions = [10, 15, 20, 30, maxQ].filter(function (v, i, arr) { return v > 0 && v <= maxQ && arr.indexOf(v) === i; });
+        const timeOptions = [10, 15, 20, 30, 45];
+
+        return (
+          '<div class="card" style="max-width:560px;margin:0 auto">' +
+            '<h2 style="font-size:20px;font-weight:800">امتحان تجريبي موقّت — ' + esc(course.title) + '</h2>' +
+            '<p style="color:var(--text-2);font-size:14.5px;margin:8px 0 18px">تُختار الأسئلة عشوائيًا وتُحفظ النتيجة تلقائيًا في سجل الامتحانات مع تحديد أضعف محور.</p>' +
+            '<div class="stack">' +
+              '<label style="display:flex;justify-content:space-between;align-items:center;gap:12px">' +
+                '<strong>عدد الأسئلة</strong>' +
+                '<select class="select" id="examCountSel">' +
+                  countOptions.map(function (v) { return '<option value="' + v + '"' + (state.examCount === v ? ' selected' : '') + '>' + v + ' سؤال</option>'; }).join('') +
+                '</select>' +
+              '</label>' +
+              '<label style="display:flex;justify-content:space-between;align-items:center;gap:12px">' +
+                '<strong>المدة بالدقائق</strong>' +
+                '<select class="select" id="examMinSel">' +
+                  timeOptions.map(function (v) { return '<option value="' + v + '"' + (state.examMinutes === v ? ' selected' : '') + '>' + v + ' دقيقة</option>'; }).join('') +
+                '</select>' +
+              '</label>' +
+              '<button type="button" class="btn btn-primary" style="margin-top:8px" id="startExamBtn">ابدأ الامتحان</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      function renderCourse() {
+        const course = getCourse(state.courseId);
+        const tabs = [
+          { id: 'review', label: 'المراجعة' },
+          { id: 'mcq', label: 'الاختيار' },
+          { id: 'essay', label: 'المقالي' },
+          { id: 'cases', label: 'الحالات' },
+          { id: 'exam', label: 'الامتحان' }
+        ];
+        let body = '';
+        if (state.tab === 'review') body = renderReview(course);
+        else if (state.tab === 'mcq') body = renderMcq(course);
+        else if (state.tab === 'essay') body = renderEssayOrCase(course, 'essay');
+        else if (state.tab === 'cases') body = renderEssayOrCase(course, 'case');
+        else body = renderExam(course);
+
+        return (
+          '<div class="course-head">' +
+            '<div>' +
+              '<h1 style="font-size:26px;font-weight:800">' + esc(course.title) + '</h1>' +
+              '<p style="margin:4px 0 0;color:var(--text-2);font-size:14.5px">' + esc(course.subtitle) + '</p>' +
+            '</div>' +
+            '<button type="button" class="btn btn-secondary btn-sm" data-route-jump="home">كل المواد</button>' +
+          '</div>' +
+          '<div class="tabs">' +
+            tabs.map(function (t) {
+              return '<button type="button" class="tab-btn' + (state.tab === t.id ? ' active' : '') + '" data-tab="' + t.id + '">' + t.label + '</button>';
+            }).join('') +
+          '</div>' +
+          body
+        );
+      }
+
+      function renderMistakes() {
+        const list = getMistakesList();
+        if (!list.length) {
+          return '<div class="card empty"><h2 style="margin-bottom:8px;color:var(--text)">بنك الأخطاء نظيف!</h2>لا توجد أسئلة خاطئة أو معلّمة للمراجعة حاليًا.</div>';
+        }
+        return (
+          '<h1 style="font-size:24px;font-weight:800;margin-bottom:16px">بنك الأخطاء والمراجعة (' + list.length + ')</h1>' +
+          '<div class="stack">' +
+          list.map(function (item) {
+            return (
+              '<article class="card">' +
+                '<div class="row">' +
+                  '<div class="row-start"><span class="tag teal">' + esc(item.course.title) + '</span>' +
+                    (item.rec.isCorrect ? '<span class="tag warn">معلّم للمراجعة</span>' : '<span class="tag bad">خطأ سابق</span>') +
+                  '</div>' +
+                  '<button type="button" class="btn btn-soft btn-sm" data-master="' + esc(ansKey(item.course.id, item.q.id)) + '">تم الإتقان</button>' +
+                '</div>' +
+                '<p style="margin:12px 0 0;font-weight:600">' + esc(item.q.prompt) + '</p>' +
+                '<div class="explain-box ok" style="margin-top:10px">' +
+                  '<strong>الإجابة الصحيحة: </strong>' + esc(item.q.choices[item.q.correctIndex]) +
+                  '<div class="hint-line">' + esc(item.q.explanation) + '</div>' +
+                '</div>' +
+              '</article>'
+            );
+          }).join('') +
+          '</div>'
+        );
+      }
+
+      function renderHistory() {
+        const exams = state.store.exams;
+        if (!exams.length) {
+          return '<div class="card empty"><h2 style="margin-bottom:8px;color:var(--text)">لا توجد امتحانات بعد</h2>ابدأ امتحانًا من أي مادة ليظهر سجلك هنا.</div>';
+        }
+        return (
+          '<h1 style="font-size:24px;font-weight:800;margin-bottom:16px">سجل الامتحانات (' + exams.length + ')</h1>' +
+          '<div class="stack">' +
+          exams.map(function (ex) {
+            return (
+              '<article class="card row">' +
+                '<div>' +
+                  '<div class="row-start"><strong>' + esc(ex.courseTitle) + '</strong><span class="tag ' + (ex.pct >= 70 ? 'ok' : 'warn') + '">' + ex.pct + '%</span></div>' +
+                  '<div style="font-size:13.5px;color:var(--text-3);margin-top:4px">' +
+                    ex.correct + ' من ' + ex.total + (ex.weakestTopic ? ' · أضعف محور: ' + esc(ex.weakestTopic) : '') +
+                    ' · ' + new Date(ex.createdAt).toLocaleDateString('ar-EG') +
+                  '</div>' +
+                '</div>' +
+                '<button type="button" class="btn btn-danger btn-sm" data-del-exam="' + esc(ex.id) + '">حذف</button>' +
+              '</article>'
+            );
+          }).join('') +
+          '</div>'
+        );
+      }
+
+      function render() {
+        updateNavState();
+        const root = document.getElementById('app');
+        if (!root) return;
+        if (state.route === 'home') root.innerHTML = renderHome();
+        else if (state.route === 'course') root.innerHTML = renderCourse();
+        else if (state.route === 'mistakes') root.innerHTML = renderMistakes();
+        else root.innerHTML = renderHistory();
+        bindEvents();
+      }
+
+      function startExam() {
+        const course = getCourse(state.courseId);
+        const pool = course.mcq.slice();
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+        }
+        const count = Math.min(state.examCount || 15, pool.length);
+        stopExamTimer();
+        state.examResult = null;
+        state.exam = {
+          courseId: course.id,
+          questions: pool.slice(0, count),
+          picks: {},
+          totalSec: (state.examMinutes || 15) * 60,
+          remainingSec: (state.examMinutes || 15) * 60
+        };
+        state.examTimerId = setInterval(function () {
+          if (!state.exam) { stopExamTimer(); return; }
+          state.exam.remainingSec--;
+          const el = document.getElementById('examTimer');
+          if (el) {
+            el.textContent = formatClock(state.exam.remainingSec);
+            el.classList.toggle('low', state.exam.remainingSec <= 60);
+          }
+          if (state.exam.remainingSec <= 0) submitExam();
+        }, 1000);
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function submitExam() {
+        if (!state.exam) return;
+        stopExamTimer();
+        const ex = state.exam;
+        const course = getCourse(ex.courseId);
+        let correct = 0;
+        const wrong = [];
+        const topicMap = {};
+        ex.questions.forEach(function (q) {
+          const picked = ex.picks[q.id];
+          const ok = picked === q.correctIndex;
+          if (!topicMap[q.topicId]) topicMap[q.topicId] = { correct: 0, total: 0 };
+          topicMap[q.topicId].total++;
+          if (ok) { correct++; topicMap[q.topicId].correct++; }
+          else wrong.push({ q: q, picked: picked });
+          if (picked !== undefined) {
+            const k = ansKey(course.id, q.id);
+            const prev = state.store.answers[k];
+            state.store.answers[k] = {
+              selectedIndex: picked,
+              isCorrect: ok,
+              flagged: prev ? Boolean(prev.flagged) : false,
+              mastered: false
+            };
+          }
+        });
+        let weakestTopic = '';
+        let weakestPct = 101;
+        Object.keys(topicMap).forEach(function (tid) {
+          const s = topicMap[tid];
+          const p = Math.round((s.correct / s.total) * 100);
+          if (p < weakestPct) { weakestPct = p; weakestTopic = topicTitle(course, tid); }
+        });
+        const pct = Math.round((correct / Math.max(1, ex.questions.length)) * 100);
+        state.store.exams.unshift({
+          id: 'ex-' + Date.now(),
+          courseId: course.id,
+          courseTitle: course.title,
+          correct: correct,
+          total: ex.questions.length,
+          pct: pct,
+          weakestTopic: weakestTopic,
+          createdAt: new Date().toISOString()
+        });
+        saveStore();
+        state.exam = null;
+        state.examResult = { correct: correct, total: ex.questions.length, pct: pct, weakestTopic: weakestTopic, wrong: wrong };
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function bindEvents() {
+        document.querySelectorAll('[data-open-course]').forEach(function (el) {
+          el.onclick = function () {
+            state.courseId = el.getAttribute('data-open-course');
+            state.route = 'course';
+            state.tab = 'review';
+            state.mcqTopic = '';
+            state.mcqLevel = '';
+            state.reviewFilterTopic = '';
+            state.examResult = null;
+            render();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+        });
+        document.querySelectorAll('[data-route-jump]').forEach(function (el) {
+          el.onclick = function () {
+            if (state.exam) stopExamTimer();
+            state.route = el.getAttribute('data-route-jump');
+            render();
+          };
+        });
+        document.querySelectorAll('[data-tab]').forEach(function (el) {
+          el.onclick = function () {
+            state.tab = el.getAttribute('data-tab');
+            state.reviewFilterTopic = '';
+            render();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+        });
+        document.querySelectorAll('[data-jump-mcq]').forEach(function (el) {
+          el.onclick = function () {
+            state.mcqTopic = el.getAttribute('data-jump-mcq');
+            state.tab = 'mcq';
+            render();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+        });
+        document.querySelectorAll('[data-toggle-fc]').forEach(function (el) {
+          el.onclick = function () {
+            const id = el.getAttribute('data-toggle-fc');
+            state.openFlashcards[id] = !state.openFlashcards[id];
+            render();
+          };
+        });
+        document.querySelectorAll('[data-note-form]').forEach(function (form) {
+          form.onsubmit = function (e) {
+            e.preventDefault();
+            const val = (form.note.value || '').trim();
+            if (!val) return;
+            state.store.notes.push({
+              id: 'n-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+              courseId: state.courseId,
+              topicId: form.getAttribute('data-note-form'),
+              content: val
+            });
+            saveStore();
+            showToast('تم حفظ الملاحظة.');
+            render();
+          };
+        });
+        document.querySelectorAll('[data-del-note]').forEach(function (btn) {
+          btn.onclick = function () {
+            const id = btn.getAttribute('data-del-note');
+            state.store.notes = state.store.notes.filter(function (n) { return n.id !== id; });
+            saveStore();
+            render();
+          };
+        });
+
+        const mcqTopicSel = document.getElementById('mcqTopicSel');
+        if (mcqTopicSel) mcqTopicSel.onchange = function () { state.mcqTopic = mcqTopicSel.value; render(); };
+        const mcqLevelSel = document.getElementById('mcqLevelSel');
+        if (mcqLevelSel) mcqLevelSel.onchange = function () { state.mcqLevel = mcqLevelSel.value; render(); };
+
+        document.querySelectorAll('[data-mcq-pick]').forEach(function (btn) {
+          btn.onclick = function () {
+            const qid = btn.getAttribute('data-mcq-pick');
+            const ci = parseInt(btn.getAttribute('data-ci'), 10);
+            const course = getCourse(state.courseId);
+            const q = course.mcq.find(function (x) { return x.id === qid; });
+            if (!q) return;
+            const k = ansKey(course.id, q.id);
+            const prev = state.store.answers[k];
+            state.store.answers[k] = {
+              selectedIndex: ci,
+              isCorrect: ci === q.correctIndex,
+              flagged: prev ? Boolean(prev.flagged) : false,
+              mastered: false
+            };
+            saveStore();
+            render();
+          };
+        });
+        document.querySelectorAll('[data-mcq-flag]').forEach(function (btn) {
+          btn.onclick = function () {
+            const qid = btn.getAttribute('data-mcq-flag');
+            const k = ansKey(state.courseId, qid);
+            const prev = state.store.answers[k] || { selectedIndex: -1, isCorrect: true, flagged: false, mastered: false };
+            prev.flagged = !prev.flagged;
+            prev.mastered = false;
+            state.store.answers[k] = prev;
+            saveStore();
+            render();
+          };
+        });
+        document.querySelectorAll('[data-mcq-reset]').forEach(function (btn) {
+          btn.onclick = function () {
+            const qid = btn.getAttribute('data-mcq-reset');
+            const k = ansKey(state.courseId, qid);
+            const prev = state.store.answers[k];
+            if (prev && prev.flagged) state.store.answers[k] = { selectedIndex: -1, isCorrect: true, flagged: true, mastered: false };
+            else delete state.store.answers[k];
+            saveStore();
+            render();
+          };
+        });
+
+        document.querySelectorAll('[data-essay-input]').forEach(function (ta) {
+          ta.oninput = function () { state.essayDrafts[ta.getAttribute('data-essay-input')] = ta.value; };
+        });
+        document.querySelectorAll('[data-grade-essay]').forEach(function (btn) {
+          btn.onclick = function () {
+            const id = btn.getAttribute('data-grade-essay');
+            const mode = btn.getAttribute('data-mode');
+            const course = getCourse(state.courseId);
+            const item = (mode === 'essay' ? course.essays : course.cases).find(function (x) { return x.id === id; });
+            if (!item) return;
+            const key = ansKey(course.id, item.id);
+            const text = state.essayDrafts[key] !== undefined ? state.essayDrafts[key] : ((state.store.essays[key] && state.store.essays[key].answerText) || '');
+            const res = gradeText(text, item.rubric, item.keywords, mode === 'essay' ? item.modelAnswer : item.modelKey);
+            state.essayGrades[key] = res;
+            const checks = [];
+            res.criteria.forEach(function (c, ci) { if (c.matched) checks.push(ci); });
+            state.store.essays[key] = { answerText: text, finalScore: res.score, checks: checks };
+            saveStore();
+            render();
+          };
+        });
+        document.querySelectorAll('[data-toggle-model]').forEach(function (btn) {
+          btn.onclick = function () {
+            const key = btn.getAttribute('data-toggle-model');
+            state.openEssayModel[key] = !state.openEssayModel[key];
+            render();
+          };
+        });
+        document.querySelectorAll('[data-rubric-check]').forEach(function (cb) {
+          cb.onchange = function () {
+            const key = cb.getAttribute('data-rubric-check');
+            const ri = parseInt(cb.getAttribute('data-ri'), 10);
+            const saved = state.store.essays[key] || { answerText: state.essayDrafts[key] || '', checks: [] };
+            const checks = Array.isArray(saved.checks) ? saved.checks.slice() : [];
+            const idx = checks.indexOf(ri);
+            if (cb.checked && idx === -1) checks.push(ri);
+            if (!cb.checked && idx !== -1) checks.splice(idx, 1);
+            saved.checks = checks;
+            saved.finalScore = checks.length;
+            state.store.essays[key] = saved;
+            saveStore();
+            render();
+          };
+        });
+
+        const examCountSel = document.getElementById('examCountSel');
+        if (examCountSel) examCountSel.onchange = function () { state.examCount = parseInt(examCountSel.value, 10); };
+        const examMinSel = document.getElementById('examMinSel');
+        if (examMinSel) examMinSel.onchange = function () { state.examMinutes = parseInt(examMinSel.value, 10); };
+        const startExamBtn = document.getElementById('startExamBtn');
+        if (startExamBtn) startExamBtn.onclick = startExam;
+        const submitExamBtn = document.getElementById('submitExamBtn');
+        if (submitExamBtn) submitExamBtn.onclick = submitExam;
+        const cancelExamBtn = document.getElementById('cancelExamBtn');
+        if (cancelExamBtn) cancelExamBtn.onclick = function () { stopExamTimer(); state.exam = null; render(); };
+        const newExamBtn = document.getElementById('newExamBtn');
+        if (newExamBtn) newExamBtn.onclick = function () { state.examResult = null; render(); };
+        document.querySelectorAll('[data-exam-pick]').forEach(function (btn) {
+          btn.onclick = function () {
+            if (!state.exam) return;
+            state.exam.picks[btn.getAttribute('data-exam-pick')] = parseInt(btn.getAttribute('data-ci'), 10);
+            render();
+          };
+        });
+
+        document.querySelectorAll('[data-master]').forEach(function (btn) {
+          btn.onclick = function () {
+            const k = btn.getAttribute('data-master');
+            if (state.store.answers[k]) {
+              state.store.answers[k].mastered = true;
+              state.store.answers[k].flagged = false;
+              saveStore();
+              showToast('تم نقل السؤال إلى المتقَنة.');
+              render();
+            }
+          };
+        });
+        document.querySelectorAll('[data-del-exam]').forEach(function (btn) {
+          btn.onclick = function () {
+            const id = btn.getAttribute('data-del-exam');
+            state.store.exams = state.store.exams.filter(function (e) { return e.id !== id; });
+            saveStore();
+            render();
+          };
+        });
+
+        const exportBtn = document.getElementById('exportBtn');
+        if (exportBtn) {
+          exportBtn.onclick = function () {
+            const blob = new Blob([JSON.stringify(state.store, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'madarek-backup.json';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('تم تنزيل النسخة الاحتياطية.');
+          };
+        }
+        const importBtn = document.getElementById('importBtn');
+        const importFile = document.getElementById('importFile');
+        if (importBtn && importFile) {
+          importBtn.onclick = function () { importFile.click(); };
+          importFile.onchange = function () {
+            const file = importFile.files && importFile.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function () {
+              try {
+                const parsed = JSON.parse(String(reader.result || '{}'));
+                state.store = {
+                  answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
+                  essays: parsed.essays && typeof parsed.essays === 'object' ? parsed.essays : {},
+                  exams: Array.isArray(parsed.exams) ? parsed.exams : [],
+                  notes: Array.isArray(parsed.notes) ? parsed.notes : [],
+                  theme: parsed.theme === 'dark' ? 'dark' : 'light'
+                };
+                saveStore();
+                applyTheme();
+                showToast('تم استيراد النسخة الاحتياطية بنجاح.');
+                render();
+              } catch (_e) {
+                showToast('ملف النسخة الاحتياطية غير صالح.');
+              }
+            };
+            reader.readAsText(file);
+            importFile.value = '';
+          };
+        }
+      }
+
+      document.getElementById('brandBtn').onclick = function () { state.route = 'home'; render(); };
+      document.querySelectorAll('.nav-btn[data-route]').forEach(function (btn) {
+        btn.onclick = function () {
+          if (state.exam) stopExamTimer();
+          state.route = btn.getAttribute('data-route');
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+      });
+      document.getElementById('themeBtn').onclick = function () {
+        state.store.theme = state.store.theme === 'dark' ? 'light' : 'dark';
+        saveStore();
+        applyTheme();
+      };
+
+      applyTheme();
+      render();
+    })();
+  </script>
+
+
+</body></html>
